@@ -1,5 +1,5 @@
 {
-  "runs": 148,
+  "runs": 149,
   "ideas": [
     {
       "name": "Decentralized Indexing Subgraph Optimization",
@@ -58,7 +58,7 @@
   ],
   "verified_revenue_usd": 0,
   "verified_expenses_usd": 0,
-  "last_run_at": "2026-11-29T20:07:14.234318+00:00",
+  "last_run_at": "2026-11-30T07:01:06.186421+00:00",
   "opportunities": [
     {
       "url": "https://github.com/tadanobutubutu/screeps/issues/5",
@@ -272,7 +272,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-11T23:43:42.676248+00:00",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "payment_verified": false,
       "payment_review_status": "lookup_failed_HTTPError"
     },
@@ -287,7 +287,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-12T00:27:36.086227+00:00",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "screening_evidence": {
         "reward_amount_stated": true,
         "acceptance_criteria_stated": true,
@@ -2077,6 +2077,29 @@
       "screening_score": 3,
       "screening_flags": [],
       "payment_verified": false
+    },
+    {
+      "url": "https://github.com/nissan/reddi-agent-protocol/issues/1211",
+      "title": "[Task] The Budget incident path is rehearsed on a mainnet build: pause, close all, resume, unfreeze and KMS grant removal",
+      "repository": "nissan/reddi-agent-protocol",
+      "description_excerpt": "<!-- workbench-outcome-format v1 -->\n## User outcome\nAs the owner, I want **to have run the Budget stop procedure once before real funds depend on it**, so that an incident on launch week is a drill I have already done.\n\n## Outcome context\nTask 11. The incident route has only been probed with a wrong secret (401); the route with the right secret, the close-all pass and the KMS grant removal have never been exercised. Part of #1157 (Budgets on mainnet for the 5 December launch), from the task list the final security round wrote on 26 November 2026 at 1079ce8. Finding detail stays in the private reports.\n\n## Scope and boundary\nA written drill in `docs/INCIDENT-RUNBOOK.md` and one timed run of it on the mainnet build pointed at a local validator (or mainnet with a 1 USDC Budget after deploy): pause new Budgets, pause signing, close all open Budgets, resume, unfreeze one Budget, remove and restore the KMS grant. Record times and what failed.\n\n**Non-goals:** Program-level pause (the program has none).\n\n## Dependencies\nMainnet signer and entry point issues; watcher issue.\n\n## BDD acceptance\n### RAP-MB9-S1\n**Given** three open Budgets on the rehearsal network  \n**When** the owner runs the drill  \n**Then** signing stops within one minute, all three close, and the payers' refunds are on chain\n\n### RAP-MB9-S2\n**Given** the KMS grant removed  \n**When** any approval is requested  \n**Then** none is signed and the operator alert says why\n\n### RAP-MB9-S3\n**Given** the drill finished  \n**When** resume is run  \n**Then** a new Budget opens and its agent's call is served\n\n## Evidence / definition of done\n- [ ] Pin the source commit, environment and commands; report actual outputs and known limitations.\n- [ ] Verify the success path and the relevant negative or failure paths.\n- [ ] Keep po",
+      "updated_at": "2026-11-30T03:47:38Z",
+      "labels": [
+        "task",
+        "v1",
+        "v1-freeze"
+      ],
+      "discovered_at": "2026-11-30T07:01:06.186421+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": false
+      },
+      "screening_score": 3,
+      "screening_flags": [],
+      "payment_verified": false
     }
   ],
   "triage": [
@@ -2160,14 +2183,14 @@
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/5",
       "title": "[Bounty: $700] Deep Recursive Generic Type Solver Fails Invariant Fuzzing in src/types/state.ts",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "reason": "Previously blacklisted; do not reconsider",
       "checked_at": "2026-11-29T20:07:25.443520+00:00"
     },
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/2",
       "title": "[Bounty: $850] Bedrock Physics: 1-Tick Kinematic Ghost Teleportation and Swept AABB Dropout",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "reason": "Issue could not be checked: HTTPError",
       "checked_at": "2026-11-29T20:07:25.443520+00:00"
     },
