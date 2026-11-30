@@ -2,7 +2,7 @@
 
 Automated screening only. No payout is verified. Safety-review candidates are NOT approved.
 
-Total: 91
+Total: 92
 Potential candidates: 6
 Safety blocked/review: 32
 
@@ -97,3 +97,4 @@ Safety blocked/review: 32
 - **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/5643: Closed issue or pull request
 - **rejected** — https://github.com/StellarRoute/StellarRoute/issues/1606: No explicit monetary reward found
 - **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/5545: Closed issue or pull request
+- **rejected** — https://github.com/nissan/reddi-agent-protocol/issues/1211: No explicit monetary reward found
