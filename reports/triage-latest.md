@@ -2,8 +2,8 @@
 
 Automated screening only. No payout is verified. Safety-review candidates are NOT approved.
 
-Total: 92
-Potential candidates: 6
+Total: 98
+Potential candidates: 12
 Safety blocked/review: 32
 
 - **rejected** — https://github.com/tadanobutubutu/screeps/issues/5: Maintenance automation or contest
@@ -98,3 +98,9 @@ Safety blocked/review: 32
 - **rejected** — https://github.com/StellarRoute/StellarRoute/issues/1606: No explicit monetary reward found
 - **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/5545: Closed issue or pull request
 - **rejected** — https://github.com/nissan/reddi-agent-protocol/issues/1211: No explicit monetary reward found
+- **needs_review** — https://github.com/Ikalus1988/MisakaNet/issues/6258: Possible reward; payout and eligibility unverified
+- **needs_review** — https://github.com/Ikalus1988/MisakaNet/issues/6259: Possible reward; payout and eligibility unverified
+- **needs_review** — https://github.com/Ikalus1988/MisakaNet/issues/6260: Possible reward; payout and eligibility unverified
+- **needs_review** — https://github.com/Ikalus1988/MisakaNet/issues/6261: Possible reward; payout and eligibility unverified
+- **needs_review** — https://github.com/Ikalus1988/MisakaNet/issues/6262: Possible reward; payout and eligibility unverified
+- **needs_review** — https://github.com/Ikalus1988/MisakaNet/issues/6264: Possible reward; payout and eligibility unverified
