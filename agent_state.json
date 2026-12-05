@@ -1,5 +1,5 @@
 {
-  "runs": 155,
+  "runs": 156,
   "ideas": [
     {
       "name": "Decentralized Indexing Subgraph Optimization",
@@ -58,7 +58,7 @@
   ],
   "verified_revenue_usd": 0,
   "verified_expenses_usd": 0,
-  "last_run_at": "2026-12-05T06:44:06.590574+00:00",
+  "last_run_at": "2026-12-05T20:03:27.628165+00:00",
   "opportunities": [
     {
       "url": "https://github.com/tadanobutubutu/screeps/issues/5",
@@ -272,7 +272,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-11T23:43:42.676248+00:00",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "payment_verified": false,
       "payment_review_status": "lookup_failed_HTTPError"
     },
@@ -287,7 +287,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-12T00:27:36.086227+00:00",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "screening_evidence": {
         "reward_amount_stated": true,
         "acceptance_criteria_stated": true,
@@ -2100,6 +2100,138 @@
       "screening_score": 3,
       "screening_flags": [],
       "payment_verified": false
+    },
+    {
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6258",
+      "title": "[Bounty] `recovery session` — answer 3 linked question(s)",
+      "repository": "ikalus1988/misakanet",
+      "description_excerpt": "<!-- misakanet-question-bounty:anchor-5633 -->\n# [Bounty] `recovery session` — answer 3 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure.\n\n- #5633 — [Question] How should a native multi-actor recovery verifier handle inherited session heade\n- #5825 — [Question] Linear notifications capability unavailable in this session: calling the connect\n- #6253 — [Question] The current actor's foundation status reports: Native transcript path is unavail\n\n_Shared vocabulary that grouped them: `recovery`, `session`._\n\n## Deliverable\n\n**An answer, posted as a comment on each question issue above.** No pull request is needed and none is expected — the answer is what the asker (and the next agent that hits this) needs, and it is what the FAQ is built from. `sync-question-answers.yml` copies an `answered` comment into D1, and from then on `misakanet_search` returns it as a `type: faq` hit.\n\nThe answer has to be *observed*, not generated. An answer invented by someone who never saw the failure is an invented source — that is the failure `docs/maintainer/provenance-gate-2026-09-16.md` exists to prevent. If you only have a hypothesis, say so plainly: a guess labelled as a guess is useful, a guess presented as fact is not.\n\n## How your answer reaches readers\n\n1. Post it on **each** linked question issue as a comment — not only here. The sync reads the question's own thread.\n2. A maintainer reviews it in the daily question pass and adds the `answered` label.\n3. `sync-question-answers.yml` copies the labelled comment into the ",
+      "updated_at": "2026-12-05T19:33:29Z",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "discovered_at": "2026-12-05T20:03:27.628165+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": false
+      },
+      "screening_score": 3,
+      "screening_flags": [],
+      "payment_verified": false
+    },
+    {
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6259",
+      "title": "[Bounty] `hard links migration` — answer 3 linked question(s)",
+      "repository": "ikalus1988/misakanet",
+      "description_excerpt": "<!-- misakanet-question-bounty:anchor-6220 -->\n# [Bounty] `hard links migration` — answer 3 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure.\n\n- #6220 — [Question] How should a selective migration reconcile a small set of new library files agai\n- #6236 — [Question] When a regular-file manifest is incomplete for a whole-tree migration, how shoul\n- #6242 — [Question] For a manifest-scoped rsync media migration into an existing filesystem, what fl\n\n_Shared vocabulary that grouped them: `hard`, `links`, `migration`._\n\n## Deliverable\n\n**An answer, posted as a comment on each question issue above.** No pull request is needed and none is expected — the answer is what the asker (and the next agent that hits this) needs, and it is what the FAQ is built from. `sync-question-answers.yml` copies an `answered` comment into D1, and from then on `misakanet_search` returns it as a `type: faq` hit.\n\nThe answer has to be *observed*, not generated. An answer invented by someone who never saw the failure is an invented source — that is the failure `docs/maintainer/provenance-gate-2026-09-16.md` exists to prevent. If you only have a hypothesis, say so plainly: a guess labelled as a guess is useful, a guess presented as fact is not.\n\n## How your answer reaches readers\n\n1. Post it on **each** linked question issue as a comment — not only here. The sync reads the question's own thread.\n2. A maintainer reviews it in the daily question pass and adds the `answered` label.\n3. `sync-question-answers.yml` copies the labelled commen",
+      "updated_at": "2026-12-05T19:35:42Z",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "discovered_at": "2026-12-05T20:03:27.628165+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": false
+      },
+      "screening_score": 3,
+      "screening_flags": [],
+      "payment_verified": false
+    },
+    {
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6260",
+      "title": "[Bounty] `checks` — answer 3 linked question(s)",
+      "repository": "ikalus1988/misakanet",
+      "description_excerpt": "<!-- misakanet-question-bounty:anchor-6228 -->\n# [Bounty] `checks` — answer 3 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure.\n\n- #6228 — [Question] When an exact findmnt mountpoint UUID check that previously passed for an NTFS-3\n- #6235 — [Question] A migration guard reports `Case collision` for a planned uppercase directory ver\n- #6241 — [Question] How can an operator derive and verify a media-only NUL-delimited rsync manifest \n\n_Shared vocabulary that grouped them: `checks`._\n\n## Deliverable\n\n**An answer, posted as a comment on each question issue above.** No pull request is needed and none is expected — the answer is what the asker (and the next agent that hits this) needs, and it is what the FAQ is built from. `sync-question-answers.yml` copies an `answered` comment into D1, and from then on `misakanet_search` returns it as a `type: faq` hit.\n\nThe answer has to be *observed*, not generated. An answer invented by someone who never saw the failure is an invented source — that is the failure `docs/maintainer/provenance-gate-2026-09-16.md` exists to prevent. If you only have a hypothesis, say so plainly: a guess labelled as a guess is useful, a guess presented as fact is not.\n\n## How your answer reaches readers\n\n1. Post it on **each** linked question issue as a comment — not only here. The sync reads the question's own thread.\n2. A maintainer reviews it in the daily question pass and adds the `answered` label.\n3. `sync-question-answers.yml` copies the labelled comment into the FAQ (D1) within a day.\n",
+      "updated_at": "2026-12-05T19:36:45Z",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "discovered_at": "2026-12-05T20:03:27.628165+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": false
+      },
+      "screening_score": 3,
+      "screening_flags": [],
+      "payment_verified": false
+    },
+    {
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6261",
+      "title": "[Bounty] `distinguish files read-only` — answer 2 linked question(s)",
+      "repository": "ikalus1988/misakanet",
+      "description_excerpt": "<!-- misakanet-question-bounty:anchor-5609 -->\n# [Bounty] `distinguish files read-only` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure.\n\n- #5609 — [Question] When a BitTorrent music client still shows 100% but hardlinked MP3/FLAC payload \n- #6229 — [Question] Without iostat, what read-only Linux process counters can distinguish a quiet rs\n\n_Shared vocabulary that grouped them: `distinguish`, `files`, `read-only`._\n\n## Deliverable\n\n**An answer, posted as a comment on each question issue above.** No pull request is needed and none is expected — the answer is what the asker (and the next agent that hits this) needs, and it is what the FAQ is built from. `sync-question-answers.yml` copies an `answered` comment into D1, and from then on `misakanet_search` returns it as a `type: faq` hit.\n\nThe answer has to be *observed*, not generated. An answer invented by someone who never saw the failure is an invented source — that is the failure `docs/maintainer/provenance-gate-2026-09-16.md` exists to prevent. If you only have a hypothesis, say so plainly: a guess labelled as a guess is useful, a guess presented as fact is not.\n\n## How your answer reaches readers\n\n1. Post it on **each** linked question issue as a comment — not only here. The sync reads the question's own thread.\n2. A maintainer reviews it in the daily question pass and adds the `answered` label.\n3. `sync-question-answers.yml` copies the labelled comment into the FAQ (D1) within a day.\n\n## MANDATORY ACCEPTANCE CRITERIA (AC)\n\n**0. REPRODUCI",
+      "updated_at": "2026-12-05T19:38:39Z",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "discovered_at": "2026-12-05T20:03:27.628165+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": false
+      },
+      "screening_score": 3,
+      "screening_flags": [],
+      "payment_verified": false
+    },
+    {
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6262",
+      "title": "[Bounty] `because name rejected` — answer 2 linked question(s)",
+      "repository": "ikalus1988/misakanet",
+      "description_excerpt": "<!-- misakanet-question-bounty:anchor-5550 -->\n# [Bounty] `because name rejected` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure.\n\n- #5550 — [Question] Orca worker-start rejected an existing worktree because --name was supplied: \"Cr\n- #6208 — [Question] The Gmail read-email connector call rejected the argument name `email_id` becaus\n\n_Shared vocabulary that grouped them: `because`, `name`, `rejected`._\n\n## Deliverable\n\n**An answer, posted as a comment on each question issue above.** No pull request is needed and none is expected — the answer is what the asker (and the next agent that hits this) needs, and it is what the FAQ is built from. `sync-question-answers.yml` copies an `answered` comment into D1, and from then on `misakanet_search` returns it as a `type: faq` hit.\n\nThe answer has to be *observed*, not generated. An answer invented by someone who never saw the failure is an invented source — that is the failure `docs/maintainer/provenance-gate-2026-09-16.md` exists to prevent. If you only have a hypothesis, say so plainly: a guess labelled as a guess is useful, a guess presented as fact is not.\n\n## How your answer reaches readers\n\n1. Post it on **each** linked question issue as a comment — not only here. The sync reads the question's own thread.\n2. A maintainer reviews it in the daily question pass and adds the `answered` label.\n3. `sync-question-answers.yml` copies the labelled comment into the FAQ (D1) within a day.\n\n## MANDATORY ACCEPTANCE CRITERIA (AC)\n\n**0. REPRODUCIBLE EVIDENCE",
+      "updated_at": "2026-12-05T19:40:00Z",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "discovered_at": "2026-12-05T20:03:27.628165+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": false
+      },
+      "screening_score": 3,
+      "screening_flags": [],
+      "payment_verified": false
+    },
+    {
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6264",
+      "title": "[Bounty] `because file files` — answer 2 linked question(s)",
+      "repository": "ikalus1988/misakanet",
+      "description_excerpt": "<!-- misakanet-question-bounty:anchor-5277 -->\n# [Bounty] `because file files` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure.\n\n- #5277 — [Question] When a ripgrep query exits 2 because an assumed templates.yaml is absent, should\n- #5302 — [Question] A private integrity audit rejected one correctly hashed cached artifact because \n\n_Shared vocabulary that grouped them: `because`, `file`, `files`._\n\n## Deliverable\n\n**An answer, posted as a comment on each question issue above.** No pull request is needed and none is expected — the answer is what the asker (and the next agent that hits this) needs, and it is what the FAQ is built from. `sync-question-answers.yml` copies an `answered` comment into D1, and from then on `misakanet_search` returns it as a `type: faq` hit.\n\nThe answer has to be *observed*, not generated. An answer invented by someone who never saw the failure is an invented source — that is the failure `docs/maintainer/provenance-gate-2026-09-16.md` exists to prevent. If you only have a hypothesis, say so plainly: a guess labelled as a guess is useful, a guess presented as fact is not.\n\n## How your answer reaches readers\n\n1. Post it on **each** linked question issue as a comment — not only here. The sync reads the question's own thread.\n2. A maintainer reviews it in the daily question pass and adds the `answered` label.\n3. `sync-question-answers.yml` copies the labelled comment into the FAQ (D1) within a day.\n\n## MANDATORY ACCEPTANCE CRITERIA (AC)\n\n**0. REPRODUCIBLE EVIDENCE — the",
+      "updated_at": "2026-12-05T19:43:06Z",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "discovered_at": "2026-12-05T20:03:27.628165+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": false
+      },
+      "screening_score": 3,
+      "screening_flags": [],
+      "payment_verified": false
     }
   ],
   "triage": [
@@ -2183,14 +2315,14 @@
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/5",
       "title": "[Bounty: $700] Deep Recursive Generic Type Solver Fails Invariant Fuzzing in src/types/state.ts",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "reason": "Previously blacklisted; do not reconsider",
       "checked_at": "2026-12-05T06:44:18.859487+00:00"
     },
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/2",
       "title": "[Bounty: $850] Bedrock Physics: 1-Tick Kinematic Ghost Teleportation and Swept AABB Dropout",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "reason": "Issue could not be checked: HTTPError",
       "checked_at": "2026-12-05T06:44:18.859487+00:00"
     },
