@@ -68,7 +68,7 @@ Safety blocked/review: 32
 - **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/3431: Closed issue or pull request
 - **rejected** — https://github.com/OracleDesk/OracleDesk-Backend/issues/61: Closed issue or pull request
 - **rejected** — https://github.com/OracleDesk/OracleDesk-Backend/issues/63: Closed issue or pull request
-- **safety_review** — https://github.com/Presago-Labs/presago/issues/158: Possible upfront payment requirement
+- **safety_review** — https://github.com/Presago-Labs/presago/issues/158: Issue could not be checked: HTTPError
 - **rejected** — https://github.com/oll4com/spaceapp/issues/63: Closed issue or pull request
 - **rejected** — https://github.com/OracleDesk/OracleDesk-Frontend/issues/82: Closed issue or pull request
 - **rejected** — https://github.com/oll4com/spaceapp/issues/64: Closed issue or pull request
