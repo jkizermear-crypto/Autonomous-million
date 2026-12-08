@@ -2,8 +2,8 @@
 
 Automated screening only. No payout is verified. Safety-review candidates are NOT approved.
 
-Total: 102
-Potential candidates: 13
+Total: 104
+Potential candidates: 8
 Safety blocked/review: 32
 
 - **rejected** — https://github.com/tadanobutubutu/screeps/issues/5: Maintenance automation or contest
@@ -77,7 +77,7 @@ Safety blocked/review: 32
 - **rejected** — https://github.com/OracleDesk/OracleDesk-SmartContract/issues/102: Closed issue or pull request
 - **rejected** — https://github.com/oll4com/spaceapp/issues/61: Closed issue or pull request
 - **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/3726: Closed issue or pull request
-- **needs_review** — https://github.com/Ikalus1988/MisakaNet/issues/3727: Possible reward; payout and eligibility unverified
+- **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/3727: Closed issue or pull request
 - **safety_review** — https://github.com/NSPG13/agent-bounties/issues/686: Possible upfront payment requirement
 - **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/3728: Closed issue or pull request
 - **rejected** — https://github.com/oll4com/spaceapp/issues/65: Closed issue or pull request
@@ -98,13 +98,15 @@ Safety blocked/review: 32
 - **rejected** — https://github.com/StellarRoute/StellarRoute/issues/1606: No explicit monetary reward found
 - **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/5545: Closed issue or pull request
 - **rejected** — https://github.com/nissan/reddi-agent-protocol/issues/1211: No explicit monetary reward found
-- **needs_review** — https://github.com/Ikalus1988/MisakaNet/issues/6258: Possible reward; payout and eligibility unverified
+- **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/6258: Closed issue or pull request
 - **needs_review** — https://github.com/Ikalus1988/MisakaNet/issues/6259: Possible reward; payout and eligibility unverified
 - **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/6260: Closed issue or pull request
 - **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/6261: Closed issue or pull request
-- **needs_review** — https://github.com/Ikalus1988/MisakaNet/issues/6262: Possible reward; payout and eligibility unverified
+- **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/6262: Closed issue or pull request
 - **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/6264: Closed issue or pull request
-- **needs_review** — https://github.com/Ikalus1988/MisakaNet/issues/6364: Possible reward; payout and eligibility unverified
-- **needs_review** — https://github.com/Ikalus1988/MisakaNet/issues/6366: Possible reward; payout and eligibility unverified
-- **needs_review** — https://github.com/Ikalus1988/MisakaNet/issues/6368: Possible reward; payout and eligibility unverified
-- **needs_review** — https://github.com/Ikalus1988/MisakaNet/issues/6369: Possible reward; payout and eligibility unverified
+- **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/6364: Closed issue or pull request
+- **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/6366: Closed issue or pull request
+- **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/6368: Closed issue or pull request
+- **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/6369: Closed issue or pull request
+- **needs_review** — https://github.com/Ikalus1988/MisakaNet/issues/6447: Possible reward; payout and eligibility unverified
+- **needs_review** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/630: Possible reward; payout and eligibility unverified
