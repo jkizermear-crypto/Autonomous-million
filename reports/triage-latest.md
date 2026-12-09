@@ -3,7 +3,7 @@
 Automated screening only. No payout is verified. Safety-review candidates are NOT approved.
 
 Total: 104
-Potential candidates: 8
+Potential candidates: 7
 Safety blocked/review: 32
 
 - **rejected** — https://github.com/tadanobutubutu/screeps/issues/5: Maintenance automation or contest
@@ -99,7 +99,7 @@ Safety blocked/review: 32
 - **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/5545: Closed issue or pull request
 - **rejected** — https://github.com/nissan/reddi-agent-protocol/issues/1211: No explicit monetary reward found
 - **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/6258: Closed issue or pull request
-- **needs_review** — https://github.com/Ikalus1988/MisakaNet/issues/6259: Possible reward; payout and eligibility unverified
+- **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/6259: Closed issue or pull request
 - **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/6260: Closed issue or pull request
 - **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/6261: Closed issue or pull request
 - **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/6262: Closed issue or pull request
