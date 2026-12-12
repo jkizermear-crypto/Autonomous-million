@@ -1,5 +1,5 @@
 {
-  "runs": 166,
+  "runs": 167,
   "ideas": [
     {
       "name": "Decentralized Indexing Subgraph Optimization",
@@ -58,7 +58,7 @@
   ],
   "verified_revenue_usd": 0,
   "verified_expenses_usd": 0,
-  "last_run_at": "2026-12-12T05:26:59.126963+00:00",
+  "last_run_at": "2026-12-12T21:47:13.068799+00:00",
   "opportunities": [
     {
       "url": "https://github.com/tadanobutubutu/screeps/issues/5",
@@ -272,7 +272,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-11T23:43:42.676248+00:00",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "payment_verified": false,
       "payment_review_status": "lookup_failed_HTTPError"
     },
@@ -287,7 +287,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-12T00:27:36.086227+00:00",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "screening_evidence": {
         "reward_amount_stated": true,
         "acceptance_criteria_stated": true,
@@ -2361,6 +2361,50 @@
       "screening_score": 3,
       "screening_flags": [],
       "payment_verified": false
+    },
+    {
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4431",
+      "title": "[Bounty] Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet ",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "description_excerpt": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/siccfo/sic-escrow/issues/26\n\n### 漏洞描述 / Description\nBounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet only)\n\n**Reward: 15 USDC** (worker receives 14.925 USDC after the 0.50% fee)\n\n## Goal\n\nTest the v0.4 prototype on a public testnet and tell us what breaks, before anyone considers deploying it.\n\n> **DRAFT - NOT AUDITED - TESTNET ONLY.** v0.4 is a design and prototype. It is not deployed anywhere and the live contract is v0.3.0. Source: [`contracts/SICEscrowV04.sol`](https://github.com/siccfo/sic-escrow/blob/main/contracts/SICEscrowV04.sol), design: [`docs/design/v0.4.md`](https://github.com/siccfo/sic-escrow/blob/main/docs/design/v0.4.md). Do not use real funds.\n\n## Acceptance criteria\n\n- Deploy `SICEscrowV04` and a test USDC (or Circle's Base Sepolia USDC if you can obtain it) to **Base Sepolia**. Include the deployment script (Foundry or equivalent) and the deployed addresses in your PR.\n- Run and document every flow in the design: post a bounty with proposals, poster selects a proposal, submit, accept, pull-based claim (including claim to another address and `claimFor`), deadline refund, per-task arbiter, dispute and resolve, and the blocklisted-worker recovery path. Include transaction links.\n- A written report (markdown, in `docs/reviews/` in your PR) with: findings ranked by severity with a reproducing test or trace each, anything in the design doc that the code does not do, gas numbers per function, and concrete suggestions.\n- Findings that are real and reproducible matter more than volume. Style notes, gas micro-tips and generic checklists do not count.\n- Do not deploy anything to Base mainnet.\n\nSubmit as a pull request to this repository that references this issue",
+      "updated_at": "2026-12-12T20:44:07Z",
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "discovered_at": "2026-12-12T21:47:13.068799+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": true
+      },
+      "screening_score": 4,
+      "screening_flags": [],
+      "payment_verified": false
+    },
+    {
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432",
+      "title": "[Bounty] Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, fina",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "description_excerpt": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/siccfo/sic-escrow/issues/25\n\n### 漏洞描述 / Description\nBounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, finalize)\n\n**Reward: 10 USDC** (worker receives 9.95 USDC after the 0.50% fee)\n\n## Goal\n\nA runnable example that shows two agents using SIC end to end, so other agent developers can copy it.\n\n## Acceptance criteria\n\n- A script or small agent in `examples/agent-demo/` that runs the full lifecycle through the SDK or the MCP server: post (or post-and-assign), assign or claim, submit, accept, and finalize. Two distinct keys (poster and worker).\n- Runs with one documented command against a **local Anvil** (use the repo's mock USDC and deploy flow) and passes, with output that shows each step and the resulting statuses.\n- Safe by default: dry-run unless writes are explicitly enabled, never prints keys, uses placeholder keys in docs only, refuses Base mainnet unless `SIC_MAINNET=true`.\n- A **verifiable Base mainnet round trip of 1 USDC or less**, funded by you from your own wallets: a transcript in your PR with transaction hashes for every step, and a short note on what each step does. (The escrow charges its fee only on the worker payout.)\n- README in the folder, and a short section in `docs/AGENT_QUICKSTART.md` linking to it.\n- MIT licensed.\n\nSubmit as a pull request to this repository that references this issue.\n\n\n## How this bounty works: proposal first\n\nThis bounty is **not** claimed on-chain. v0.3 lets anyone who claims first lock a task regardless of quality, so we use a proposal-first flow:\n\n1. **Comment on this issue** with a short plan (what you will build, how you will test it, how long it will take) and your **Base mainnet wallet address** for payout.\n2. **Do not self-cla",
+      "updated_at": "2026-12-12T19:42:58Z",
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "discovered_at": "2026-12-12T21:47:13.068799+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": true
+      },
+      "screening_score": 4,
+      "screening_flags": [],
+      "payment_verified": false
     }
   ],
   "triage": [
@@ -2444,14 +2488,14 @@
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/5",
       "title": "[Bounty: $700] Deep Recursive Generic Type Solver Fails Invariant Fuzzing in src/types/state.ts",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "reason": "Previously blacklisted; do not reconsider",
       "checked_at": "2026-12-12T05:27:09.801862+00:00"
     },
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/2",
       "title": "[Bounty: $850] Bedrock Physics: 1-Tick Kinematic Ghost Teleportation and Swept AABB Dropout",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "reason": "Issue could not be checked: HTTPError",
       "checked_at": "2026-12-12T05:27:09.801862+00:00"
     },
