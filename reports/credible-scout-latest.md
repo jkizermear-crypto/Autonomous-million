@@ -1,19 +1,17 @@
 # Credible Scout v4
 
-Checked: 2026-12-12T21:47:13.068799+00:00
-GitHub issues returned: 90
-New candidates stored: 2
+Checked: 2026-12-13T12:21:21.373512+00:00
+GitHub issues returned: 91
+New candidates stored: 0
 Previously stored blocked-repository items quarantined: 2
 All saved candidates are UNVERIFIED; no payment or escrow was authenticated.
 
 ## Exclusion counts
-- already_known_or_rejected: 2
-- missing_reward_or_deliverables: 83
-- safety_flags: 3
+- already_known_or_rejected: 5
+- missing_reward_or_deliverables: 82
+- safety_flags: 4
 
 ## New candidates
-- https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4431 — evidence indicators 4/4; payment verified: no
-- https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432 — evidence indicators 4/4; payment verified: no
 
 ## Search errors
 - None
