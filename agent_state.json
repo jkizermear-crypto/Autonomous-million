@@ -1,5 +1,5 @@
 {
-  "runs": 169,
+  "runs": 170,
   "ideas": [
     {
       "name": "Decentralized Indexing Subgraph Optimization",
@@ -58,7 +58,7 @@
   ],
   "verified_revenue_usd": 0,
   "verified_expenses_usd": 0,
-  "last_run_at": "2026-12-14T07:29:05.944523+00:00",
+  "last_run_at": "2026-12-15T09:44:22.458500+00:00",
   "opportunities": [
     {
       "url": "https://github.com/tadanobutubutu/screeps/issues/5",
@@ -272,7 +272,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-11T23:43:42.676248+00:00",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "payment_verified": false,
       "payment_review_status": "lookup_failed_HTTPError"
     },
@@ -287,7 +287,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-12T00:27:36.086227+00:00",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "screening_evidence": {
         "reward_amount_stated": true,
         "acceptance_criteria_stated": true,
@@ -2405,6 +2405,25 @@
       "screening_score": 4,
       "screening_flags": [],
       "payment_verified": false
+    },
+    {
+      "url": "https://github.com/Novatip/novatip-contracts/issues/384",
+      "title": "Mixed-token totals: get_jar_stats and get_supporter_stats still add amounts in different tokens",
+      "repository": "novatip/novatip-contracts",
+      "description_excerpt": "## Summary\n\n#314 asked for this and was closed, but the change never landed: `Stats` is still\nkeyed by jar alone. `JarStats.total` and `SupporterStats.total` add every settled\ntip, whatever token it was paid in. With several tokens allowlisted, a jar's total is a sum of\nunrelated units, for example 5 USDC + 5 EURC reported as \"10\". CONTRACT.md now\nwarns about this, but every client still shows the wrong number.\n\nTrack totals per token under `Stats(jar, token)`, and add\n`get_jar_stats_for_token(jar, token)`. Keep the existing `total` for the default\ntoken only, so old clients show a correct (if partial) number, and say so in the\ndocs.\n\n## Acceptance criteria\n\n- [ ] Per-token totals are written on every settled tip, recurring collection and batch entry.\n- [ ] `get_jar_stats` reports the default token only; the new view reports any token.\n- [ ] Delete and rename move or clear the per-token entries.\n- [ ] Docs, interface, changelog and version updated.\n\n## Getting started\n\nFork this repository, clone your fork, and add this repo as `upstream`:\n\n```bash\ngit clone https://github.com/<your-username>/novatip-contracts.git\ncd novatip-contracts\ngit remote add upstream https://github.com/Novatip/novatip-contracts.git\n```\n\nCreate a branch for this issue:\n\n```bash\ngit checkout -b fix/per-token-stats\n```\n\nSuggested commit message:\n\n```\nfix: track jar and supporter totals per token\n```\n\nRun `make ci` before pushing (format check, clippy, tests, wasm build and size check). If you changed the public interface, also run `make interface` and `make check-docs` and add a `CHANGELOG.md` entry. Then open a pull request from your fork against `main` and link this issue with `Closes #<number>`. Every pull request must pass the required **build-test** and **PR safety check** jobs before it can b",
+      "updated_at": "2026-12-15T08:48:19Z",
+      "labels": [],
+      "discovered_at": "2026-12-15T09:44:22.458500+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": false
+      },
+      "screening_score": 3,
+      "screening_flags": [],
+      "payment_verified": false
     }
   ],
   "triage": [
@@ -2488,14 +2507,14 @@
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/5",
       "title": "[Bounty: $700] Deep Recursive Generic Type Solver Fails Invariant Fuzzing in src/types/state.ts",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "reason": "Previously blacklisted; do not reconsider",
       "checked_at": "2026-12-14T07:29:17.066563+00:00"
     },
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/2",
       "title": "[Bounty: $850] Bedrock Physics: 1-Tick Kinematic Ghost Teleportation and Swept AABB Dropout",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "reason": "Issue could not be checked: HTTPError",
       "checked_at": "2026-12-14T07:29:17.066563+00:00"
     },
