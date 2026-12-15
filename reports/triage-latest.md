@@ -2,8 +2,8 @@
 
 Automated screening only. No payout is verified. Safety-review candidates are NOT approved.
 
-Total: 106
-Potential candidates: 9
+Total: 107
+Potential candidates: 10
 Safety blocked/review: 34
 
 - **rejected** — https://github.com/tadanobutubutu/screeps/issues/5: Maintenance automation or contest
@@ -112,3 +112,4 @@ Safety blocked/review: 34
 - **needs_review** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/630: Possible reward; payout and eligibility unverified
 - **needs_review** — https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4431: Possible reward; payout and eligibility unverified
 - **needs_review** — https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432: Possible reward; payout and eligibility unverified
+- **needs_review** — https://github.com/Novatip/novatip-contracts/issues/384: Possible reward; payout and eligibility unverified
