@@ -1,5 +1,5 @@
 {
-  "runs": 172,
+  "runs": 173,
   "ideas": [
     {
       "name": "Decentralized Indexing Subgraph Optimization",
@@ -58,7 +58,7 @@
   ],
   "verified_revenue_usd": 0,
   "verified_expenses_usd": 0,
-  "last_run_at": "2026-12-16T16:51:21.846312+00:00",
+  "last_run_at": "2026-12-16T23:51:05.291391+00:00",
   "opportunities": [
     {
       "url": "https://github.com/tadanobutubutu/screeps/issues/5",
@@ -272,7 +272,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-11T23:43:42.676248+00:00",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "payment_verified": false,
       "payment_review_status": "lookup_failed_HTTPError"
     },
@@ -287,7 +287,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-12T00:27:36.086227+00:00",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "screening_evidence": {
         "reward_amount_stated": true,
         "acceptance_criteria_stated": true,
@@ -2448,6 +2448,174 @@
       "screening_score": 3,
       "screening_flags": [],
       "payment_verified": false
+    },
+    {
+      "url": "https://github.com/safetrustcr/backend-SafeTrust/issues/917",
+      "title": "epic-agent-payment",
+      "repository": "safetrustcr/backend-safetrust",
+      "description_excerpt": "<!-- TITLE (paste in the GitHub title field): epic: agent payments with x402 and MPP on Stellar -->\n<!-- Suggested labels: epic, x402, mpp, agent -->\n<!-- Create this issue last, then replace each \"Issue NN\" with its GitHub number (#123). -->\n\n## Issue Summary\nAn AI agent should be able to find a SafeTrust property, pay for optional checks, and reserve it with an escrow deposit that a human approves. This epic fixes the current x402 flow, groups the code in `x402/`, and adds MPP.\n\n## Type of Issue\n- [x] Bug\n- [x] Feature Request\n- [ ] Documentation\n- [ ] Performance\n- [ ] Security\n- [ ] Other (please specify)\n\n## Current Behavior\n- Standard x402 clients cannot pay the booking routes, and our own agent's payments do not match the server's requirements.\n- The agent calls endpoints that the backend does not have, and it cannot sign in with only a wallet.\n- MPP is not supported.\n\n## Expected Behavior\n```text\nx402/\n├── agent/     # MCP booking agent (moved from agent/)\n└── mpp/       # MPP service: Charge and Session\nwebhook/src/   # x402 middleware and the booking API stay here\n```\n\n| Payment | Protocol |\n|---|---|\n| Paid services (0.005 USDC each) | x402 or MPP |\n| Hold fee (0.01) and booking fee (0.10) | x402 |\n| Booking deposit | Soroban escrow, never x402 or MPP |\n\n## Tasks\n### 1. Fix and reorganize\n- [ ] Issue 01: Send a v2-compliant 402 challenge on the booking routes\n- [ ] Issue 02: Keep sub-cent prices exact (after 01)\n- [ ] Issue 03: Return payment receipts and expose x402 headers (after 01)\n- [ ] Issue 04: Move the booking agent into `x402/agent`\n- [ ] Issue 05: Align the agent with the real backend API (after 04)\n- [ ] Issue 06: Wallet-only sign-in for agents\n- [ ] Issue 07: Use the standard x402 client flow in the agent (after 01, 04)\n\n### 2. Property services\n-",
+      "updated_at": "2026-12-16T23:45:37Z",
+      "labels": [
+        "Stellar Wave"
+      ],
+      "discovered_at": "2026-12-16T23:51:05.291391+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": true
+      },
+      "screening_score": 4,
+      "screening_flags": [],
+      "payment_verified": false
+    },
+    {
+      "url": "https://github.com/safetrustcr/backend-SafeTrust/issues/918",
+      "title": "fix(x402): send a v2-compliant 402 challenge on the booking routes",
+      "repository": "safetrustcr/backend-safetrust",
+      "description_excerpt": "<!-- TITLE (paste in the GitHub title field): fix(x402): send a v2-compliant 402 challenge on the booking routes -->\n<!-- Suggested labels: bug, x402, priority: high -->\n\n## Issue Summary\n`POST /api/v1/bookings` and `POST /api/v1/bookings/hold` answer with a hand-built 402 challenge that declares `x402Version: 2` but does not follow the v2 format. Standard x402 clients cannot pay it, and payments from our own agent are rejected.\n\n**Depends on:** none\n**Suggested branch:** `fix/x402-booking-challenge`\n\n## Type of Issue\n- [x] Bug\n- [ ] Feature Request\n- [ ] Documentation\n- [ ] Performance\n- [ ] Security\n- [ ] Other (please specify)\n\n## Current Behavior\n`defaultEngine.buildPaymentRequirement` in `webhook/src/middleware/x402-payment.middleware.ts` builds the challenge by hand, while verification uses requirements built by the SDK. The two disagree:\n\n| Field | We send | x402 v2 expects |\n|---|---|---|\n| Amount | `maxAmountRequired: 0.1` (number, in USDC) | `amount: \"1000000\"` (string, 7-decimal base units) |\n| Asset | `asset: { code, contract }` | `asset: \"C...\"` (string) |\n| Payee | `pay_to` | `payTo` |\n| Timeout | missing | `maxTimeoutSeconds: 300` |\n| Fee sponsorship | missing | `extra: { areFeesSponsored: true }` |\n| Resource | missing | `resource: { url, ... }` |\n\nConsequences:\n\n1. **Third-party agents cannot pay.** `@x402/fetch` stops before signing.\n2. **Our agent's payment does not match.** The agent fills the missing timeout with `60` (`adaptSafeTrust402Response` in `agent/src/payments.ts`). The server builds `300`, and `findMatchingRequirements` compares the fields by deep equality, so the answer is another 402.\n3. **The wrong facilitator can be advertised.** With `X402_FACILITATOR_URL` unset on testnet, the challenge names `channels.openzeppelin.com`, but `webhook",
+      "updated_at": "2026-12-16T23:48:34Z",
+      "labels": [
+        "Stellar Wave"
+      ],
+      "discovered_at": "2026-12-16T23:51:05.291391+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": true
+      },
+      "screening_score": 4,
+      "screening_flags": [],
+      "payment_verified": false
+    },
+    {
+      "url": "https://github.com/safetrustcr/backend-SafeTrust/issues/931",
+      "title": "test(agent): run the full booking scenario on Stellar testnet",
+      "repository": "safetrustcr/backend-safetrust",
+      "description_excerpt": "<!-- TITLE (paste in the GitHub title field): test(agent): run the full booking scenario on Stellar testnet -->\n<!-- Suggested labels: testing, agent, x402, stellar -->\n\n## Issue Summary\nAdd a one-command testnet wallet setup and a real end-to-end run of the main scenario: find a house in La Fortuna, check it, get human approval, and fund the escrow.\n\n**Depends on:** Issues  to\n- Issue: #918 \n- Issue: #926 \n- Issue: #930 adds the MPP variant\n\n\n**Suggested branch:** `test/agent-testnet-scenario`\n\n## Type of Issue\n- [ ] Bug\n- [ ] Feature Request\n- [ ] Documentation\n- [ ] Performance\n- [ ] Security\n- [x] Other: end-to-end test\n\n## Current Behavior\n`npm run demo:testnet` uses a mock server and never contacts a live backend, which is why the problems in Issues 01 and 05 were not noticed. The webhook's own testnet test needs a payment and a session token prepared by hand.\n\n## Expected Behavior\n| Phase | Action | Cost |\n|---|---|---:|\n| 1. Discovery | `search_properties` | free |\n| 2. Checks | `verify_property_details`, `check_booking_conditions` | 0.010 USDC |\n| 3. Hold | `hold_dates` | 0.010 USDC |\n| 4. Approval | the user confirms the property and the deposit | free |\n| 5. Booking | `create_booking` | 0.100 USDC |\n| 6. Escrow | `fund_deposit`, then wait for `funded` | 45.00 USDC deposit |\n| | **Total agent fees** | **0.120 USDC** |\n| | **Total including the deposit** | **45.120 USDC** |\n\nThe remaining rental balance is 105.00 USDC of a 150.00 USDC stay.\n\n## Tasks\n- [ ] Add `npm run setup:testnet`. It creates or reuses agent, host and platform wallets, funds them with XLM and adds the USDC trustlines. It must refuse mainnet, never overwrite an existing key, and write secrets only to a git-ignored file with restricted permissions.\n- [ ] Explain how to get testnet USDC from th",
+      "updated_at": "2026-12-16T23:50:13Z",
+      "labels": [
+        "Stellar Wave"
+      ],
+      "discovered_at": "2026-12-16T23:51:05.291391+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": true
+      },
+      "screening_score": 4,
+      "screening_flags": [],
+      "payment_verified": false
+    },
+    {
+      "url": "https://github.com/safetrustcr/backend-SafeTrust/issues/919",
+      "title": "fix(x402): keep sub-cent prices exact instead of rounding to two decimals",
+      "repository": "safetrustcr/backend-safetrust",
+      "description_excerpt": "<!-- TITLE (paste in the GitHub title field): fix(x402): keep sub-cent prices exact instead of rounding to two decimals -->\n<!-- Suggested labels: bug, x402 -->\n\n## Issue Summary\nThe booking payment engine formats prices with `toFixed(2)`, so any price below one cent is changed. Current prices (0.01 and 0.10 USDC) are not affected, but the 0.005 USDC services planned in Issue 09 would be if they used this engine.\n\n**Depends on:** \n- Issue: #917 \n**Suggested branch:** `fix/x402-sub-cent-prices`\n\n## Type of Issue\n- [x] Bug\n- [ ] Feature Request\n- [ ] Documentation\n- [ ] Performance\n- [ ] Security\n- [ ] Other (please specify)\n\n## Current Behavior\n`requirementsFor` in `webhook/src/middleware/x402-payment.middleware.ts` uses `$${amountUsdc.toFixed(2)}`:\n\n| Intended price | Price requested |\n|---|---|\n| 0.001 USDC | `$0.00` |\n| 0.005 USDC | `$0.01` (double) |\n| 0.01 USDC | `$0.01` |\n| 0.10 USDC | `$0.10` |\n\n`settlementIdempotencyKey` in `webhook/src/services/x402-settlement.service.ts` also uses `toFixed(2)`, so different sub-cent prices share the same amount prefix. `x402-unless-authenticated.ts` uses `toFixed(3)`.\n\n## Expected Behavior\nPrices keep all 7 USDC decimals, and one helper formats them everywhere.\n\n## Reproduction Steps\n1. Run `node -e \"for (const a of [0.001,0.005]) console.log('$' + a.toFixed(2))\"`.\n2. Observe `$0.00` and `$0.01`.\n\n## Tasks\n- [ ] Add one helper that turns a decimal string into an x402 price and into 7-decimal base units, without floating-point arithmetic.\n- [ ] Use it in `requirementsFor`, `x402-unless-authenticated.ts` and `X402_PRICE`.\n- [ ] Reject zero, negative and more-than-7-decimal prices at startup.\n- [ ] Fix `settlementIdempotencyKey` for sub-cent amounts **without changing the keys of 0.01 and 0.10 payments**, so settled rows in `safet",
+      "updated_at": "2026-12-16T23:46:39Z",
+      "labels": [
+        "Stellar Wave"
+      ],
+      "discovered_at": "2026-12-16T23:51:05.291391+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": false
+      },
+      "screening_score": 3,
+      "screening_flags": [],
+      "payment_verified": false
+    },
+    {
+      "url": "https://github.com/safetrustcr/backend-SafeTrust/issues/925",
+      "title": "feat(search): filter properties by type and total stay price",
+      "repository": "safetrustcr/backend-safetrust",
+      "description_excerpt": "\n## Issue Summary\nAgents need to search with requests such as \"a house or cottage in La Fortuna, at least 2 bedrooms, 200 USDC for the whole stay\". Search does not support property type or total price yet.\n\n**Depends on:** none\n**Suggested branch:** `feat/search-type-total-price`\n\n## Type of Issue\n- [ ] Bug\n- [x] Feature Request\n- [ ] Documentation\n- [ ] Performance\n- [ ] Security\n- [ ] Other (please specify)\n\n## Current Behavior\n`GET /api/v1/properties/search` accepts dates, `guests`, `location`, `min_bedrooms` and `max_price`. `max_price` limits the **nightly** price, so an agent may confuse it with the total budget. The `category` column exists on apartments (default `Apartment`) but is not a search filter.\n\n## Expected Behavior\n```http\nGET /api/v1/properties/search?location=La%20Fortuna&check_in=2027-01-15&check_out=2027-01-20&guests=4&min_bedrooms=2&property_type=house,cottage&max_total_price=200.00\n```\n\n## Tasks\n- [ ] Define the allowed property types, map them to `category`, and normalize existing values in a migration.\n- [ ] Add `property_type` (one or more values) and `max_total_price` to `propertySearchQuerySchema`.\n- [ ] Filter in SQL, so `has_more` and pagination stay correct.\n- [ ] Calculate the total with the same rules as `calculatePropertyQuote`.\n- [ ] Return `property_type` in each result.\n- [ ] Keep `max_price` as the nightly limit, and document the difference.\n- [ ] Add both filters to the agent's `search_properties` tool.\n\n## Acceptance Criteria\n- [ ] Five nights at 40.00 USDC matches `max_total_price=200.00`; 40.01 does not.\n- [ ] Invalid types and malformed amounts return 400 before any payment is requested.\n- [ ] Searches without the new filters return the same results as before.\n- [ ] The migration has a working `down.sql`.\n\n## Supporting Informa",
+      "updated_at": "2026-12-16T23:50:34Z",
+      "labels": [
+        "Stellar Wave"
+      ],
+      "discovered_at": "2026-12-16T23:51:05.291391+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": false
+      },
+      "screening_score": 3,
+      "screening_flags": [],
+      "payment_verified": false
+    },
+    {
+      "url": "https://github.com/safetrustcr/backend-SafeTrust/issues/926",
+      "title": "feat(x402): add paid property-details and booking-conditions services",
+      "repository": "safetrustcr/backend-safetrust",
+      "description_excerpt": "<!-- TITLE (paste in the GitHub title field): feat(x402): add paid property-details and booking-conditions services -->\n<!-- Suggested labels: enhancement, x402, agent -->\n\n## Issue Summary\nAdd two optional services that agents pay for per request through x402: `verify_property_details` and `check_booking_conditions`, at 0.005 USDC each.\n\n**Depends on:**\n- Issue: #918 \n- Issue: #921 \n- Issue: #922 \n\n**Suggested branch:** `feat/x402-agent-services`\n\n## Type of Issue\n- [ ] Bug\n- [x] Feature Request\n- [ ] Documentation\n- [ ] Performance\n- [ ] Security\n- [ ] Other (please specify)\n\n## Current Behavior\nAgents can pay for anonymous search, holds and bookings. There is no paid service to check a listing or its booking conditions before reserving it.\n\n## Expected Behavior\n| Tool | Endpoint | Price |\n|---|---|---:|\n| `verify_property_details` | `GET /api/v1/agent-services/properties/:id/verification` | 0.005 USDC |\n| `check_booking_conditions` | `GET /api/v1/agent-services/properties/:id/booking-conditions?check_in&check_out&guests` | 0.005 USDC |\n\n- **Verification** reports facts we can prove: the listing is active, the host has a verified wallet, the number of open reports, capacity, bedrooms, and when it was last updated.\n- **Booking conditions** reports availability, total, deposit, remaining balance, the non-refundable hold and booking fees, the hold duration, and what happens when the deposit is not funded.\n\n## Tasks\n- [ ] Put the business logic in services that do not depend on the payment method, because Issue 10 reuses them for MPP.\n- [ ] Protect the routes with `paymentMiddleware` from `@x402/express`, and mount them before the `/api` authentication boundary.\n- [ ] Validate the input and confirm that the property exists **before** asking for payment.\n- [ ] Return the t",
+      "updated_at": "2026-12-16T23:48:56Z",
+      "labels": [
+        "Stellar Wave"
+      ],
+      "discovered_at": "2026-12-16T23:51:05.291391+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": false
+      },
+      "screening_score": 3,
+      "screening_flags": [],
+      "payment_verified": false
+    },
+    {
+      "url": "https://github.com/safetrustcr/backend-SafeTrust/issues/927",
+      "title": "feat(mpp): add an MPP Charge service in x402/mpp",
+      "repository": "safetrustcr/backend-safetrust",
+      "description_excerpt": "<!-- TITLE (paste in the GitHub title field): -->\n<!-- Suggested labels: enhancement, mpp, x402 -->\n\n## Issue Summary\nAdd the Machine Payments Protocol (MPP) next to x402, starting with the **Charge** intent: one on-chain USDC payment per request. Both services from Issue 09 become payable through either protocol.\n\n- Issue: #921 \n- Issue: #926\n\n**Suggested branch:** `feat/mpp-charge`\n\n## Type of Issue\n- [ ] Bug\n- [x] Feature Request\n- [ ] Documentation\n- [ ] Performance\n- [ ] Security\n- [ ] Other (please specify)\n\n## Current Behavior\nSafeTrust supports x402 only, and `docs/stellar/x402-protocol.md` explains why MPP was not chosen. We now want both.\n\nMPP cannot be installed in `webhook` today. `@stellar/mpp` 0.7.1 requires `@stellar/stellar-sdk` ^15.1.0, and `webhook` uses ^17.5.0, so npm stops with `ERESOLVE`.\n\n## Expected Behavior\nA separate service in `x402/mpp` has its own `package.json` and lockfile. It takes MPP payments and gets the data from the webhook through an internal route.\n\n```text\nAgent ── MPP ──> x402/mpp ── signed internal request ──> webhook\nAgent ── x402 ─────────────────────────────────────────> webhook\n```\n\nBeing separate also keeps the MPP keys out of the webhook. Holds and bookings stay on x402, because their fees are linked to `x402_settlements`.\n\n## Tasks\n- [ ] Create `x402/mpp` as an ESM TypeScript package with this tested set of versions: `@stellar/mpp` 0.7.1, `mppx` 0.6.31, `@stellar/stellar-sdk` 15.1.0, `viem` 2.53.1. Do not use `--legacy-peer-deps`.\n- [ ] Offer the two Issue 09 services at 0.005 USDC with `stellar.charge` in pull mode.\n- [ ] Follow this order: validate the input, fetch the data, charge, then return the data with the receipt. Pull mode moves the money immediately, so a failed lookup must never happen after the charge. Fetch ",
+      "updated_at": "2026-12-16T23:44:59Z",
+      "labels": [
+        "Stellar Wave"
+      ],
+      "discovered_at": "2026-12-16T23:51:05.291391+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": false
+      },
+      "screening_score": 3,
+      "screening_flags": [],
+      "payment_verified": false
+    },
+    {
+      "url": "https://github.com/safetrustcr/backend-SafeTrust/issues/930",
+      "title": "feat(agent): pay with MPP under the same spending limits",
+      "repository": "safetrustcr/backend-safetrust",
+      "description_excerpt": "<!-- TITLE (paste in the GitHub title field): feat(agent): pay with MPP under the same spending limits -->\n<!-- Suggested labels: enhancement, agent, mpp -->\n\n## Issue Summary\nLet the booking agent pay for the \n- Issue: #926 services with x402 or MPP, using one shared budget.\n\n**Depends on:** \n- Issue: #924 \n- Issue: #927 \n\n**Suggested branch:** `feat/agent-mpp-client`\n\n## Type of Issue\n- [ ] Bug\n- [x] Feature Request\n- [ ] Documentation\n- [ ] Performance\n- [ ] Security\n- [ ] Other (please specify)\n\n## Current Behavior\nThe agent supports x402 only. It uses `@stellar/stellar-sdk` 17, so it cannot install `@stellar/mpp` directly.\n\n## Expected Behavior\n`AGENT_PAYMENT_PROTOCOL=x402|mpp` selects the protocol, with `x402` as the default. `SpendingLedger` approves every payment whichever protocol is used.\n\n## Tasks\n- [ ] Export a small client from `x402/mpp` and add it to the agent as `file:../mpp`. Share plain data only, never Stellar SDK objects, because the two packages load different SDK versions.\n- [ ] Do not let the MPP client replace the global `fetch`, which could pay for unrelated requests.\n- [ ] Check amount, currency, recipient and network before signing, then reserve the budget.\n- [ ] Use separate reservations per protocol, and never retry with the other protocol while a payment is uncertain.\n- [ ] Store protocol, amount and transaction hash, and show them in `spending_summary`.\n- [ ] Install and build both packages in the agent's CI.\n\n## Acceptance Criteria\n- [ ] The same tool works with both protocols and returns the same data.\n- [ ] One x402 and one MPP call of 0.005 USDC use 0.010 USDC of the same budget.\n- [ ] An altered recipient, currency, network or amount is refused before signing.\n- [ ] A timeout after paying does not cause a second payment.\n\n## Supportin",
+      "updated_at": "2026-12-16T23:48:42Z",
+      "labels": [
+        "Stellar Wave"
+      ],
+      "discovered_at": "2026-12-16T23:51:05.291391+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": false
+      },
+      "screening_score": 3,
+      "screening_flags": [],
+      "payment_verified": false
     }
   ],
   "triage": [
@@ -2531,14 +2699,14 @@
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/5",
       "title": "[Bounty: $700] Deep Recursive Generic Type Solver Fails Invariant Fuzzing in src/types/state.ts",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "reason": "Previously blacklisted; do not reconsider",
       "checked_at": "2026-12-16T16:51:41.073754+00:00"
     },
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/2",
       "title": "[Bounty: $850] Bedrock Physics: 1-Tick Kinematic Ghost Teleportation and Swept AABB Dropout",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "reason": "Issue could not be checked: HTTPError",
       "checked_at": "2026-12-16T16:51:41.073754+00:00"
     },
