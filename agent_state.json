@@ -1,5 +1,5 @@
 {
-  "runs": 171,
+  "runs": 172,
   "ideas": [
     {
       "name": "Decentralized Indexing Subgraph Optimization",
@@ -58,7 +58,7 @@
   ],
   "verified_revenue_usd": 0,
   "verified_expenses_usd": 0,
-  "last_run_at": "2026-12-16T05:41:56.105594+00:00",
+  "last_run_at": "2026-12-16T16:51:21.846312+00:00",
   "opportunities": [
     {
       "url": "https://github.com/tadanobutubutu/screeps/issues/5",
@@ -272,7 +272,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-11T23:43:42.676248+00:00",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "payment_verified": false,
       "payment_review_status": "lookup_failed_HTTPError"
     },
@@ -287,7 +287,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-12T00:27:36.086227+00:00",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "screening_evidence": {
         "reward_amount_stated": true,
         "acceptance_criteria_stated": true,
@@ -2424,6 +2424,30 @@
       "screening_score": 3,
       "screening_flags": [],
       "payment_verified": false
+    },
+    {
+      "url": "https://github.com/milepost-labs/milepost/issues/859",
+      "title": "Stat tiles: amounts read out in words",
+      "repository": "milepost-labs/milepost",
+      "description_excerpt": "## What and why\nA stat tile shows an amount like \"12,500.00 USDC\". Screen readers read figures and units unevenly. Standing passes a spoken form by hand (`describeAmount`), the other tiles don't.\n\n## Context\n- Read the app brief first: [`frontend/PROJECT.md`](https://github.com/milepost-labs/milepost/blob/dev/frontend/PROJECT.md). It covers the protocol, the data sources and the non-negotiables.\n- The stat tile in `src/components/ui/` (exported from `index.ts`); `describeAmount` in `src/lib/amount.ts`; the hand-made case in `src/pages/Standing.tsx`.\n\n## Suggested approach\nLet the tile take an amount and asset and produce its spoken form itself, then use that everywhere a tile shows money, and remove Standing's special case.\n\n## Acceptance criteria\n- [ ] Every money tile has a spoken form from `describeAmount`\n- [ ] Standing's hand-written label is gone\n- [ ] Tested\n- [ ] Light and dark, down to 360px, no horizontal scroll\n- [ ] Keyboard reachable, visible focus, 44px minimum tap targets\n- [ ] New values go in `tokens.css`, never hard-coded in page CSS\n- [ ] `npm run lint`, `npm run build` and `npm run test` pass in `frontend/`\n\n## Out of scope\n- Other components.\n\n## Branch and commits\n\n```sh\ngit checkout -b a11y/stat-tile-amounts dev\n```\n\n```sh\ngit commit -m \"fix(a11y): stat tiles read amounts in words\"\n```\n\n## Notes for contributors\n\n- **Branch from `dev` and open your pull request against `dev`.**\n- **Claim the issue before starting.** Comment here so it can be assigned and two\n  people do not build the same thing.\n- **Write a PR description that says what you did and why**, not one that restates\n  the issue. If you made a judgement call, name it. If you disagreed with the\n  suggested approach and did something better, say so, and explain the reasoning.\n- **Link the ",
+      "updated_at": "2026-12-16T16:32:41Z",
+      "labels": [
+        "accessibility",
+        "enhancement",
+        "complexity: medium",
+        "frontend"
+      ],
+      "discovered_at": "2026-12-16T16:51:21.846312+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": false
+      },
+      "screening_score": 3,
+      "screening_flags": [],
+      "payment_verified": false
     }
   ],
   "triage": [
@@ -2507,14 +2531,14 @@
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/5",
       "title": "[Bounty: $700] Deep Recursive Generic Type Solver Fails Invariant Fuzzing in src/types/state.ts",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "reason": "Previously blacklisted; do not reconsider",
       "checked_at": "2026-12-16T05:42:06.260759+00:00"
     },
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/2",
       "title": "[Bounty: $850] Bedrock Physics: 1-Tick Kinematic Ghost Teleportation and Swept AABB Dropout",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "reason": "Issue could not be checked: HTTPError",
       "checked_at": "2026-12-16T05:42:06.260759+00:00"
     },
