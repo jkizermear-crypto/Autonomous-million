@@ -2,9 +2,9 @@
 
 Automated screening only. No payout is verified. Safety-review candidates are NOT approved.
 
-Total: 108
-Potential candidates: 10
-Safety blocked/review: 34
+Total: 116
+Potential candidates: 13
+Safety blocked/review: 39
 
 - **rejected** — https://github.com/tadanobutubutu/screeps/issues/5: Maintenance automation or contest
 - **rejected** — https://github.com/relayhop/sn-monetization-runtime/issues/1277: Maintenance automation or contest
@@ -114,3 +114,11 @@ Safety blocked/review: 34
 - **needs_review** — https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432: Possible reward; payout and eligibility unverified
 - **needs_review** — https://github.com/Novatip/novatip-contracts/issues/384: Possible reward; payout and eligibility unverified
 - **rejected** — https://github.com/milepost-labs/milepost/issues/859: No explicit monetary reward found
+- **safety_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/917: Possible upfront payment requirement
+- **safety_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/918: Possible upfront payment requirement
+- **safety_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/931: Possible upfront payment requirement
+- **safety_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/919: Possible upfront payment requirement
+- **needs_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/925: Possible reward; payout and eligibility unverified
+- **safety_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/926: Possible upfront payment requirement
+- **needs_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/927: Possible reward; payout and eligibility unverified
+- **needs_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/930: Possible reward; payout and eligibility unverified
