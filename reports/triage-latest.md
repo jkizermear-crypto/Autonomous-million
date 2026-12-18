@@ -2,9 +2,9 @@
 
 Automated screening only. No payout is verified. Safety-review candidates are NOT approved.
 
-Total: 116
-Potential candidates: 13
-Safety blocked/review: 39
+Total: 119
+Potential candidates: 14
+Safety blocked/review: 41
 
 - **rejected** — https://github.com/tadanobutubutu/screeps/issues/5: Maintenance automation or contest
 - **rejected** — https://github.com/relayhop/sn-monetization-runtime/issues/1277: Maintenance automation or contest
@@ -122,3 +122,6 @@ Safety blocked/review: 39
 - **safety_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/926: Possible upfront payment requirement
 - **needs_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/927: Possible reward; payout and eligibility unverified
 - **needs_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/930: Possible reward; payout and eligibility unverified
+- **safety_review** — https://github.com/safetrustcr/frontend-SafeTrust/issues/815: Possible upfront payment requirement
+- **safety_review** — https://github.com/safetrustcr/frontend-SafeTrust/issues/814: Possible upfront payment requirement
+- **needs_review** — https://github.com/safetrustcr/frontend-SafeTrust/issues/816: Possible reward; payout and eligibility unverified
