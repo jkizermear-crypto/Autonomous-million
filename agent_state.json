@@ -1,5 +1,5 @@
 {
-  "runs": 176,
+  "runs": 177,
   "ideas": [
     {
       "name": "Decentralized Indexing Subgraph Optimization",
@@ -58,7 +58,7 @@
   ],
   "verified_revenue_usd": 0,
   "verified_expenses_usd": 0,
-  "last_run_at": "2026-12-17T21:53:20.823659+00:00",
+  "last_run_at": "2026-12-18T04:33:13.597885+00:00",
   "opportunities": [
     {
       "url": "https://github.com/tadanobutubutu/screeps/issues/5",
@@ -272,7 +272,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-11T23:43:42.676248+00:00",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "payment_verified": false,
       "payment_review_status": "lookup_failed_HTTPError"
     },
@@ -287,7 +287,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-12T00:27:36.086227+00:00",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "screening_evidence": {
         "reward_amount_stated": true,
         "acceptance_criteria_stated": true,
@@ -2616,6 +2616,69 @@
       "screening_score": 3,
       "screening_flags": [],
       "payment_verified": false
+    },
+    {
+      "url": "https://github.com/safetrustcr/frontend-SafeTrust/issues/815",
+      "title": "feat(agent-payments): public page \"Book with your AI assistant\"",
+      "repository": "safetrustcr/frontend-safetrust",
+      "description_excerpt": "> **Depends on:** #814\n>\n> **Branch:** `feat/issue-815-ai-assistant-page`\n\n## 📘 Issue Summary\nAdd a public page at `/ai-assistant` that explains how a guest can book SafeTrust stays with their own AI assistant, what each step costs and how the deposit stays protected in escrow.\n\n## Type of Issue\n- [x] Feature Request\n\n## Current Behavior\nNothing on the website says that AI assistants can search, hold and book stays, or what they pay.\n\n## Expected Behavior\nA public page, styled like the guest pages (no login), with these sections:\n\n1. **Hero.** Title \"Book with your AI assistant\". One sentence: \"Ask your assistant to find and reserve a stay. You approve the deposit, and it stays in escrow until check-in.\" Add a secondary link to `/rent`.\n2. **How it works, 3 steps** (lucide icons, cards):\n   - \"Ask\": you tell your assistant what you need.\n   - \"It searches and holds\": it pays small fees in USDC to check availability and hold a room.\n   - \"You approve the deposit\": you approve the deposit on SafeTrust, and the money waits in escrow.\n3. **Price table**, read from the demo data:\n\n   | Step | Price | Who pays |\n   |---|---|---|\n   | Search stays | Free | – |\n   | Check a property | 0.005 USDC | Assistant |\n   | Hold a room (15 minutes) | 0.01 USDC | Assistant |\n   | Booking fee | 0.10 USDC | Assistant |\n   | Deposit | Price of the stay | You, into escrow |\n\n4. **Example**: the Costa Rica scenario as a static timeline that reuses `ProcessStepper` from `@/features/escrow`: \"Find a villa near Arenal for 3 nights\" → 2 checks → hold → booking fee → approval → deposit in escrow. End with \"Total fees: 0.12 USDC.\"\n5. **Safety** (3 short points): the assistant has its own spending limit; deposits always need your approval; escrow releases the money only after check-in.\n6. **FAQ** usi",
+      "updated_at": "2026-12-18T04:25:08Z",
+      "labels": [
+        "Stellar Wave"
+      ],
+      "discovered_at": "2026-12-18T04:33:13.597885+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": true
+      },
+      "screening_score": 4,
+      "screening_flags": [],
+      "payment_verified": false
+    },
+    {
+      "url": "https://github.com/safetrustcr/frontend-SafeTrust/issues/814",
+      "title": "feat(agent-payments): add feature folder, types and demo data",
+      "repository": "safetrustcr/frontend-safetrust",
+      "description_excerpt": "> **Blocks:** #815 #816 #817 #818 #819 · **Backend for the dApp wiring:** safetrustcr/backend-SafeTrust#943, safetrustcr/backend-SafeTrust#944, safetrustcr/backend-SafeTrust#945\n>\n> **Branch:** `feat/issue-814-agent-payments-foundation`\n\n## 📘 Issue Summary\nCreate `src/features/agent-payments/` with the types, demo data and amount formatter that every other screen in the epic uses. No UI in this issue.\n\n## Type of Issue\n- [x] Feature Request\n\n## Current Behavior\nThere is no place for agent payment data in the frontend.\n\n## Expected Behavior\nThis structure:\n\n```text\nsrc/features/agent-payments/\n  model/types.ts\n  model/format.ts\n  model/format.test.ts\n  data/demo.ts\n  components/        (empty for now, add a .gitkeep)\n  index.ts\n```\n\n`model/types.ts` has the same fields as the backend responses of safetrustcr/backend-SafeTrust#943, safetrustcr/backend-SafeTrust#944 and safetrustcr/backend-SafeTrust#945, in camelCase:\n\n```ts\nexport type PaymentProtocol = \"x402\" | \"mpp\";\nexport type PaymentKind = \"property_check\" | \"hold\" | \"booking_fee\" | \"service\";\nexport type PaymentStatus = \"settled\" | \"pending\" | \"released\" | \"failed\";\n\nexport interface AgentWallet { address: string; network: \"stellar:testnet\" | \"stellar:pubnet\"; }\n\nexport interface AgentPayment {\n  id: string;\n  kind: PaymentKind;\n  protocol: PaymentProtocol;\n  amount: string;          // decimal string, USDC\n  status: PaymentStatus;\n  txHash: string | null;\n  apartmentName: string | null;\n  createdAt: string;       // ISO 8601\n}\n\nexport interface AgentBudget { spent: string; limit: string; currency: \"USDC\"; }\n\nexport type ApprovalStatus = \"pending\" | \"approved\" | \"declined\" | \"expired\";\nexport interface ApprovalRequest {\n  id: string;\n  status: ApprovalStatus;\n  apartment: { id: string; name: string; location: string",
+      "updated_at": "2026-12-18T04:25:11Z",
+      "labels": [
+        "Stellar Wave"
+      ],
+      "discovered_at": "2026-12-18T04:33:13.597885+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": false
+      },
+      "screening_score": 3,
+      "screening_flags": [],
+      "payment_verified": false
+    },
+    {
+      "url": "https://github.com/safetrustcr/frontend-SafeTrust/issues/816",
+      "title": "feat(agent-payments): agent activity page in the dashboard",
+      "repository": "safetrustcr/frontend-safetrust",
+      "description_excerpt": "> **Depends on:** #814 · **Backend for the dApp wiring:** safetrustcr/backend-SafeTrust#945\n>\n> **Branch:** `feat/issue-816-agent-activity-page`\n\n## 📘 Issue Summary\nAdd `/dashboard/agent`, where the signed-in guest sees what their AI assistant spent, every paid call it made, and the agent wallet it uses.\n\n## Type of Issue\n- [x] Feature Request\n\n## Current Behavior\nFees paid by the agent are recorded on the backend (`x402_settlements`) but no screen shows them.\n\n## Expected Behavior\nA new sidebar item \"AI assistant\" (lucide `Bot` icon), placed after \"Messages\" in `src/components/layouts/nav-items.ts`. The page shows:\n\n1. **Header**: title \"AI assistant\", subtitle \"What your assistant paid and booked for you\", and a `DemoBadge`.\n2. **Pending approvals banner** (only when there is a pending approval): \"Your assistant is waiting for your approval\", linking to `/dashboard/agent/approvals/[id]` (#817).\n3. **Budget meter**: \"0.12 of 0.15 USDC used\". It is a simple bar built with a `div` and `role=\"progressbar\"` plus `aria-valuenow`, `aria-valuemin` and `aria-valuemax`, because the repo has no Progress component. The bar turns `destructive` at 90% or more. Add a link \"Change limits\" to `/dashboard/profile/agent` (#818).\n4. **Agent wallet card**: short address, `copy-button`, `NetworkChip`, and a link to the account on Stellar Expert.\n5. **Paid calls**: use `components/ui/responsive-table.tsx` (a table on desktop, cards on mobile). Columns: date, what it was (label from `kind`, e.g. \"Property check\"), stay, protocol chip (`x402` or `MPP`), amount, status, transaction link.\n   - Status colors: settled = `success`, pending = `info`, released = `muted` with the text \"Released (hold ended)\", failed = `destructive`.\n   - A filter by status, plus a total row for the visible rows.\n6. *",
+      "updated_at": "2026-12-18T04:24:27Z",
+      "labels": [
+        "Stellar Wave"
+      ],
+      "discovered_at": "2026-12-18T04:33:13.597885+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": false
+      },
+      "screening_score": 3,
+      "screening_flags": [],
+      "payment_verified": false
     }
   ],
   "triage": [
@@ -2699,14 +2762,14 @@
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/5",
       "title": "[Bounty: $700] Deep Recursive Generic Type Solver Fails Invariant Fuzzing in src/types/state.ts",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "reason": "Previously blacklisted; do not reconsider",
       "checked_at": "2026-12-17T21:53:37.799337+00:00"
     },
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/2",
       "title": "[Bounty: $850] Bedrock Physics: 1-Tick Kinematic Ghost Teleportation and Swept AABB Dropout",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "reason": "Issue could not be checked: HTTPError",
       "checked_at": "2026-12-17T21:53:37.799337+00:00"
     },
