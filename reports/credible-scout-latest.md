@@ -1,17 +1,18 @@
 # Credible Scout v4
 
-Checked: 2026-12-18T12:13:06.286687+00:00
-GitHub issues returned: 93
+Checked: 2026-12-18T21:42:02.655512+00:00
+GitHub issues returned: 95
 New candidates stored: 1
 Previously stored blocked-repository items quarantined: 2
 All saved candidates are UNVERIFIED; no payment or escrow was authenticated.
 
 ## Exclusion counts
-- missing_reward_or_deliverables: 87
-- safety_flags: 5
+- already_known_or_rejected: 2
+- missing_reward_or_deliverables: 89
+- safety_flags: 3
 
 ## New candidates
-- https://github.com/JSE-ORG/trust-link-backend/issues/1307 — evidence indicators 3/4; payment verified: no
+- https://github.com/StellarRoute/StellarRoute/issues/1696 — evidence indicators 3/4; payment verified: no
 
 ## Search errors
 - None
