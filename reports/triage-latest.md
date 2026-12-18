@@ -2,8 +2,8 @@
 
 Automated screening only. No payout is verified. Safety-review candidates are NOT approved.
 
-Total: 120
-Potential candidates: 14
+Total: 121
+Potential candidates: 13
 Safety blocked/review: 41
 
 - **rejected** — https://github.com/tadanobutubutu/screeps/issues/5: Maintenance automation or contest
@@ -121,8 +121,9 @@ Safety blocked/review: 41
 - **needs_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/925: Possible reward; payout and eligibility unverified
 - **safety_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/926: Possible upfront payment requirement
 - **needs_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/927: Possible reward; payout and eligibility unverified
-- **needs_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/930: Possible reward; payout and eligibility unverified
+- **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/930: Closed issue or pull request
 - **safety_review** — https://github.com/safetrustcr/frontend-SafeTrust/issues/815: Possible upfront payment requirement
 - **safety_review** — https://github.com/safetrustcr/frontend-SafeTrust/issues/814: Possible upfront payment requirement
 - **needs_review** — https://github.com/safetrustcr/frontend-SafeTrust/issues/816: Possible reward; payout and eligibility unverified
-- **rejected** — https://github.com/JSE-ORG/trust-link-backend/issues/1307: No explicit monetary reward found
+- **rejected** — https://github.com/JSE-ORG/trust-link-backend/issues/1307: Closed issue or pull request
+- **rejected** — https://github.com/StellarRoute/StellarRoute/issues/1696: No explicit monetary reward found
