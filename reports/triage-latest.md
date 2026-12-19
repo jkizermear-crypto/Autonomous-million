@@ -4,7 +4,7 @@ Automated screening only. No payout is verified. Safety-review candidates are NO
 
 Total: 124
 Potential candidates: 14
-Safety blocked/review: 39
+Safety blocked/review: 38
 
 - **rejected** — https://github.com/tadanobutubutu/screeps/issues/5: Maintenance automation or contest
 - **rejected** — https://github.com/relayhop/sn-monetization-runtime/issues/1277: Maintenance automation or contest
@@ -95,7 +95,7 @@ Safety blocked/review: 39
 - **rejected** — https://github.com/Kaycee276/Chesster/issues/675: Closed issue or pull request
 - **rejected** — https://github.com/OracleDesk/OracleDesk-Frontend/issues/288: Closed issue or pull request
 - **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/5643: Closed issue or pull request
-- **rejected** — https://github.com/StellarRoute/StellarRoute/issues/1606: No explicit monetary reward found
+- **rejected** — https://github.com/StellarRoute/StellarRoute/issues/1606: Closed issue or pull request
 - **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/5545: Closed issue or pull request
 - **rejected** — https://github.com/nissan/reddi-agent-protocol/issues/1211: No explicit monetary reward found
 - **rejected** — https://github.com/Ikalus1988/MisakaNet/issues/6258: Closed issue or pull request
@@ -123,10 +123,10 @@ Safety blocked/review: 39
 - **needs_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/927: Possible reward; payout and eligibility unverified
 - **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/930: Closed issue or pull request
 - **safety_review** — https://github.com/safetrustcr/frontend-SafeTrust/issues/815: Possible upfront payment requirement
-- **safety_review** — https://github.com/safetrustcr/frontend-SafeTrust/issues/814: Possible upfront payment requirement
+- **rejected** — https://github.com/safetrustcr/frontend-SafeTrust/issues/814: Closed issue or pull request
 - **needs_review** — https://github.com/safetrustcr/frontend-SafeTrust/issues/816: Possible reward; payout and eligibility unverified
 - **rejected** — https://github.com/JSE-ORG/trust-link-backend/issues/1307: Closed issue or pull request
-- **rejected** — https://github.com/StellarRoute/StellarRoute/issues/1696: No explicit monetary reward found
+- **rejected** — https://github.com/StellarRoute/StellarRoute/issues/1696: Closed issue or pull request
 - **needs_review** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/674: Possible reward; payout and eligibility unverified
 - **rejected** — https://github.com/safetrustcr/dApp-SafeTrust/issues/654: No explicit monetary reward found
 - **rejected** — https://github.com/safetrustcr/dApp-SafeTrust/issues/657: No explicit monetary reward found
