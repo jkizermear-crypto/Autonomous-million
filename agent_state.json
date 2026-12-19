@@ -1,5 +1,5 @@
 {
-  "runs": 179,
+  "runs": 180,
   "ideas": [
     {
       "name": "Decentralized Indexing Subgraph Optimization",
@@ -58,7 +58,7 @@
   ],
   "verified_revenue_usd": 0,
   "verified_expenses_usd": 0,
-  "last_run_at": "2026-12-18T21:42:02.655512+00:00",
+  "last_run_at": "2026-12-19T04:27:02.122612+00:00",
   "opportunities": [
     {
       "url": "https://github.com/tadanobutubutu/screeps/issues/5",
@@ -272,7 +272,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-11T23:43:42.676248+00:00",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "payment_verified": false,
       "payment_review_status": "lookup_failed_HTTPError"
     },
@@ -287,7 +287,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-12T00:27:36.086227+00:00",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "screening_evidence": {
         "reward_amount_stated": true,
         "acceptance_criteria_stated": true,
@@ -2727,6 +2727,63 @@
       "screening_score": 3,
       "screening_flags": [],
       "payment_verified": false
+    },
+    {
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/674",
+      "title": "Grant Application - sealForge: private sealed-bid sales on Zcash for crypto-native sales and the art market, launched with genesisForge",
+      "repository": "zcashcommunitygrants/zcashcommunitygrants",
+      "description_excerpt": "### Terms and Conditions\n\n- [x] I agree to the [Grant Agreement](https://9ba4718c-5c73-47c3-a024-4fc4e5278803.usrfiles.com/ugd/9ba471_ee4a8e9e224a4060a201124ba444aa7f.pdf) terms if funded\n- [x] I agree to [Provide KYC information](https://9ba4718c-5c73-47c3-a024-4fc4e5278803.usrfiles.com/ugd/9ba471_ee4a8e9e224a4060a201124ba444aa7f.pdf) if funded above $50,000 USD\n- [x] I agree to disclose conflicts of interest\n- [x] I agree to adhere to the [Code of Conduct](https://forum.zcashcommunity.com/t/zcg-code-of-conduct/41787) and [Communication Guidelines](https://forum.zcashcommunity.com/t/zcg-communication-guidelines/44284)\n- [x] I understand all milestone deliverables will be validated and accepted by their intended users or their representatives, who will confirm that the deliverables meet the required quality, functionality, and usability for each user story.\n- [x] I agree that for any new open-source software, I will create a `CONTRIBUTING.md` file that reflects the high standards of Zcash development, using the [`librustzcash` style guides](https://github.com/zcash/librustzcash/blob/main/CONTRIBUTING.md#styleguides) as a primary reference.\n- [x] I understand when contributing to existing Zcash code, I am required to adhere to the project specific contribution guidelines, paying close attention to any [merge](https://github.com/zcash/librustzcash/blob/main/CONTRIBUTING.md#merge-workflow), [branch](https://github.com/zcash/librustzcash/blob/main/CONTRIBUTING.md#branch-history), [pull request](https://github.com/zcash/librustzcash/blob/main/CONTRIBUTING.md#pull-request-review), and [commit](https://github.com/zcash/librustzcash/blob/main/CONTRIBUTING.md#commit-messages) guidelines as exemplified in the `librustzcash` repository.\n- [x] I agree to post request details on the",
+      "updated_at": "2026-12-19T03:40:56Z",
+      "labels": [],
+      "discovered_at": "2026-12-19T04:27:02.122612+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": true
+      },
+      "screening_score": 4,
+      "screening_flags": [],
+      "payment_verified": false
+    },
+    {
+      "url": "https://github.com/safetrustcr/dApp-SafeTrust/issues/654",
+      "title": "feat(frontend): connect the agent screens to apps/api — replace demo data with live agent data",
+      "repository": "safetrustcr/dapp-safetrust",
+      "description_excerpt": "<!-- GitHub title: feat(frontend): connect the agent screens to apps/api — replace demo data with live agent data -->\n<!-- Labels: frontend, api, agent -->\n\n> **🧷 Sleeve draft. Post only after these are merged:** #D-4 and #D-5 in this repo\n>\n> **Part of:** #D-0 · **Depends on:** #D-4, #D-5\n\n## Issue Summary\nReplace the demo data in the agent screens with the `apps/api` routes from D-4. Follow the dApp's existing contract for live data: mappers never pad missing values with demo values.\n\n## Type of Issue\n- [x] Feature\n\n- Issue related: #653 \n\n## Branch Strategy\nBranch from `main` as `feat/issue-N-frontend-agent-live-data` and target `main`. The issue template still says `consolidation-pattern`, but that branch no longer exists.\n\n## Current Behavior\n```typescript\n// apps/frontend/src/features/agent-payments/...\nimport { DEMO_ACTIVITY } from \"../data/demo\"; // ❌ every guest sees the same Costa Rica data\n```\n\n## Expected Behavior\n- `apps/frontend/src/lib/api/agent.ts`, built like `lib/api/escrow.ts` on `lib/api/client.ts`: `getActivity`, `listApprovals`, `getApproval`, `declineApproval`, `getLimits`, `putLimits`, `listAgentWallets`, `linkAgentWallet` and `revokeAgentWallet`.\n- `features/agent-payments/adapters.ts`, which maps snake_case responses to the camelCase types, following the contract at the top of `features/listings/adapters.ts`:\n  - required fields throw when missing\n  - optional fields are `undefined`, never `''` or `0`\n  - amounts stay decimal strings and are never converted\n- Hooks in `features/agent-payments/` that load the data with loading, empty and error states. Use the pattern the dApp already uses for API data, and do not add a new data library.\n- `apps/frontend` has no demo mode, so after this issue the demo data is used only in tests. Move it to a test",
+      "updated_at": "2026-12-19T03:37:39Z",
+      "labels": [],
+      "discovered_at": "2026-12-19T04:27:02.122612+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": true
+      },
+      "screening_score": 4,
+      "screening_flags": [],
+      "payment_verified": false
+    },
+    {
+      "url": "https://github.com/safetrustcr/dApp-SafeTrust/issues/657",
+      "title": "test(e2e): run the Costa Rica agent booking scenario against the dApp on testnet",
+      "repository": "safetrustcr/dapp-safetrust",
+      "description_excerpt": "<!-- GitHub title: test(e2e): run the Costa Rica agent booking scenario against the dApp on testnet — agent pays, guest approves -->\n<!-- Labels: test, e2e, agent, x402 -->\n\n> **🧷 Sleeve draft. Post only after these are merged:** #D-1 to #D-7 in this repo, and backend-SafeTrust #931\n>\n> **Port from:** backend-SafeTrust #931 (scenario script, PR #___)\n>\n> **Part of:** #D-0 · **Depends on:** #D-7\n\n## Issue Summary\nProve the whole flow works in the dApp: the agent from backend-SafeTrust `x402/agent` books a stay against `apps/api`, and a guest approves the deposit on `apps/frontend` with their own wallet. Run it on Stellar testnet.\n\n## Type of Issue\n- [x] Feature\n\n## Branch Strategy\nBranch from `main` as `feat/issue-N-e2e-agent-booking` and target `main`. The issue template still says `consolidation-pattern`, but that branch no longer exists.\n\n## Current Behavior\n```text\napps/frontend/e2e has golden-path and dispute-path specs, but no agent scenario.\nbackend #931 runs the scenario only against backend-SafeTrust.\n```\n\n## Expected Behavior\n- `scripts/testnet/provision.ts` creates the guest, the agent wallet (funded with testnet USDC) and the link.\n- A Playwright spec `apps/frontend/e2e/agent-booking.spec.ts`:\n  1. Starts the agent from backend-SafeTrust `x402/agent` with `SAFETRUST_API_URL=http://localhost:3002`, using the #931 script (or the agent CLI) with the Villa Arenal Vista prompt.\n  2. Waits for the approval request.\n  3. Logs in as the guest, opens `/dashboard/agent`, and checks 0.12 USDC spent and the pending banner.\n  4. Approves and signs with the test wallet fixture.\n  5. Checks that the approval is `used`, the escrow is funded, the booking shows \"Booked by your assistant\", and Messages has the 3 agent events.\n- Runs in CI only when manually triggered (`workflow",
+      "updated_at": "2026-12-19T03:39:29Z",
+      "labels": [],
+      "discovered_at": "2026-12-19T04:27:02.122612+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": true
+      },
+      "screening_score": 4,
+      "screening_flags": [],
+      "payment_verified": false
     }
   ],
   "triage": [
@@ -2810,14 +2867,14 @@
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/5",
       "title": "[Bounty: $700] Deep Recursive Generic Type Solver Fails Invariant Fuzzing in src/types/state.ts",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "reason": "Previously blacklisted; do not reconsider",
       "checked_at": "2026-12-18T21:42:19.371250+00:00"
     },
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/2",
       "title": "[Bounty: $850] Bedrock Physics: 1-Tick Kinematic Ghost Teleportation and Swept AABB Dropout",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "reason": "Issue could not be checked: HTTPError",
       "checked_at": "2026-12-18T21:42:19.371250+00:00"
     },
