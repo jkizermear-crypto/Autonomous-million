@@ -2,9 +2,9 @@
 
 Automated screening only. No payout is verified. Safety-review candidates are NOT approved.
 
-Total: 121
-Potential candidates: 13
-Safety blocked/review: 41
+Total: 124
+Potential candidates: 14
+Safety blocked/review: 39
 
 - **rejected** — https://github.com/tadanobutubutu/screeps/issues/5: Maintenance automation or contest
 - **rejected** — https://github.com/relayhop/sn-monetization-runtime/issues/1277: Maintenance automation or contest
@@ -114,8 +114,8 @@ Safety blocked/review: 41
 - **needs_review** — https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432: Possible reward; payout and eligibility unverified
 - **needs_review** — https://github.com/Novatip/novatip-contracts/issues/384: Possible reward; payout and eligibility unverified
 - **rejected** — https://github.com/milepost-labs/milepost/issues/859: No explicit monetary reward found
-- **safety_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/917: Possible upfront payment requirement
-- **safety_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/918: Possible upfront payment requirement
+- **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/917: Closed issue or pull request
+- **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/918: Closed issue or pull request
 - **safety_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/931: Possible upfront payment requirement
 - **safety_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/919: Possible upfront payment requirement
 - **needs_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/925: Possible reward; payout and eligibility unverified
@@ -127,3 +127,6 @@ Safety blocked/review: 41
 - **needs_review** — https://github.com/safetrustcr/frontend-SafeTrust/issues/816: Possible reward; payout and eligibility unverified
 - **rejected** — https://github.com/JSE-ORG/trust-link-backend/issues/1307: Closed issue or pull request
 - **rejected** — https://github.com/StellarRoute/StellarRoute/issues/1696: No explicit monetary reward found
+- **needs_review** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/674: Possible reward; payout and eligibility unverified
+- **rejected** — https://github.com/safetrustcr/dApp-SafeTrust/issues/654: No explicit monetary reward found
+- **rejected** — https://github.com/safetrustcr/dApp-SafeTrust/issues/657: No explicit monetary reward found
