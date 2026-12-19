@@ -2,7 +2,7 @@
 
 Automated screening only. No payout is verified. Safety-review candidates are NOT approved.
 
-Total: 124
+Total: 125
 Potential candidates: 14
 Safety blocked/review: 38
 
@@ -130,3 +130,4 @@ Safety blocked/review: 38
 - **needs_review** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/674: Possible reward; payout and eligibility unverified
 - **rejected** — https://github.com/safetrustcr/dApp-SafeTrust/issues/654: No explicit monetary reward found
 - **rejected** — https://github.com/safetrustcr/dApp-SafeTrust/issues/657: No explicit monetary reward found
+- **rejected** — https://github.com/soterika/aura-vault-protocol/issues/1724: No explicit monetary reward found
