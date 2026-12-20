@@ -1,5 +1,5 @@
 {
-  "runs": 185,
+  "runs": 186,
   "ideas": [
     {
       "name": "Decentralized Indexing Subgraph Optimization",
@@ -58,7 +58,7 @@
   ],
   "verified_revenue_usd": 0,
   "verified_expenses_usd": 0,
-  "last_run_at": "2026-12-20T11:47:39.869875+00:00",
+  "last_run_at": "2026-12-20T16:59:58.438260+00:00",
   "opportunities": [
     {
       "url": "https://github.com/tadanobutubutu/screeps/issues/5",
@@ -272,7 +272,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-11T23:43:42.676248+00:00",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "payment_verified": false,
       "payment_review_status": "lookup_failed_HTTPError"
     },
@@ -287,7 +287,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-12T00:27:36.086227+00:00",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "screening_evidence": {
         "reward_amount_stated": true,
         "acceptance_criteria_stated": true,
@@ -2806,6 +2806,30 @@
       "screening_score": 3,
       "screening_flags": [],
       "payment_verified": false
+    },
+    {
+      "url": "https://github.com/Cookit-labs/Intent/issues/209",
+      "title": "Let agents act through session keys, inside the user's limits",
+      "repository": "cookit-labs/intent",
+      "description_excerpt": "**Repo:** Intent (`apps/mobile`, `apps/dapp/lib/agents`, `packages/accounts`) · **Labels:** `mobile`, `backend`, `smart-account` · **Depends on:** Cookit-labs/intent-stellar-contracts#7, Cookit-labs/Intent#208\r\n\r\n### Background\r\nIntent's promise is that you just ask. For recurring tasks like \"pay my light bill every month\" or \"save 20 USDC every Friday\", asking for Face ID each time defeats the point. Session keys from Cookit-labs/intent-stellar-contracts#7 let the user approve once, with hard limits the contract enforces.\r\n\r\n### What exists today\r\n- The agent race and scheduled payments run on web, but every execution needs the user's wallet signature (`apps/dapp/lib/agents/`, the standing-order routes in `app/api/standing`).\r\n- No session concept exists in the app or the API.\r\n\r\n### Tasks\r\n- [ ] Chat flow: when a request is recurring, the agent proposes a session with the allowed action, the amount per run, the monthly maximum and the expiry, in plain words (\"Pay Ikeja Electric up to ₦20,000 once a month until June\").\r\n- [ ] The user approves it with one passkey prompt, which calls `buildGrantSession` (Cookit-labs/Intent#204) and submits it.\r\n- [ ] The backend scheduler runs the task with the session key, only through actions the session allows, and records each run.\r\n- [ ] A **Sessions** screen listing active sessions with remaining allowance and expiry, plus revoke (one passkey prompt).\r\n- [ ] Notifications for every run, and for every refusal with the reason (for example \"over the monthly limit\").\r\n- [ ] **Session key storage.** Decide whether the key lives on the device (runs only while the phone is online) or in a server-side signer (runs any time, but is a target). Recommend the latter, with on-chain caps from Cookit-labs/intent-stellar-contracts#7 as the safety",
+      "updated_at": "2026-12-20T16:50:46Z",
+      "labels": [
+        "smart-account",
+        "backend",
+        "mobile",
+        "Stellar Wave"
+      ],
+      "discovered_at": "2026-12-20T16:59:58.438260+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": false
+      },
+      "screening_score": 3,
+      "screening_flags": [],
+      "payment_verified": false
     }
   ],
   "triage": [
@@ -2889,14 +2913,14 @@
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/5",
       "title": "[Bounty: $700] Deep Recursive Generic Type Solver Fails Invariant Fuzzing in src/types/state.ts",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "reason": "Previously blacklisted; do not reconsider",
       "checked_at": "2026-12-20T11:47:54.509437+00:00"
     },
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/2",
       "title": "[Bounty: $850] Bedrock Physics: 1-Tick Kinematic Ghost Teleportation and Swept AABB Dropout",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "reason": "Issue could not be checked: HTTPError",
       "checked_at": "2026-12-20T11:47:54.509437+00:00"
     },
