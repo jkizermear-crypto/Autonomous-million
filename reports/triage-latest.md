@@ -2,9 +2,9 @@
 
 Automated screening only. No payout is verified. Safety-review candidates are NOT approved.
 
-Total: 125
+Total: 126
 Potential candidates: 13
-Safety blocked/review: 38
+Safety blocked/review: 39
 
 - **rejected** — https://github.com/tadanobutubutu/screeps/issues/5: Maintenance automation or contest
 - **rejected** — https://github.com/relayhop/sn-monetization-runtime/issues/1277: Maintenance automation or contest
@@ -131,3 +131,4 @@ Safety blocked/review: 38
 - **rejected** — https://github.com/safetrustcr/dApp-SafeTrust/issues/654: No explicit monetary reward found
 - **rejected** — https://github.com/safetrustcr/dApp-SafeTrust/issues/657: No explicit monetary reward found
 - **rejected** — https://github.com/soterika/aura-vault-protocol/issues/1724: No explicit monetary reward found
+- **safety_review** — https://github.com/Cookit-labs/Intent/issues/209: Possible upfront payment requirement
