@@ -3,8 +3,8 @@
 Automated screening only. No payout is verified. Safety-review candidates are NOT approved.
 
 Total: 127
-Potential candidates: 11
-Safety blocked/review: 40
+Potential candidates: 10
+Safety blocked/review: 39
 
 - **rejected** — https://github.com/tadanobutubutu/screeps/issues/5: Maintenance automation or contest
 - **rejected** — https://github.com/relayhop/sn-monetization-runtime/issues/1277: Maintenance automation or contest
@@ -120,7 +120,7 @@ Safety blocked/review: 40
 - **safety_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/919: Possible upfront payment requirement
 - **needs_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/925: Possible reward; payout and eligibility unverified
 - **safety_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/926: Possible upfront payment requirement
-- **needs_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/927: Possible reward; payout and eligibility unverified
+- **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/927: Closed issue or pull request
 - **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/930: Closed issue or pull request
 - **safety_review** — https://github.com/safetrustcr/frontend-SafeTrust/issues/815: Possible upfront payment requirement
 - **rejected** — https://github.com/safetrustcr/frontend-SafeTrust/issues/814: Closed issue or pull request
@@ -132,4 +132,4 @@ Safety blocked/review: 40
 - **rejected** — https://github.com/safetrustcr/dApp-SafeTrust/issues/657: No explicit monetary reward found
 - **rejected** — https://github.com/soterika/aura-vault-protocol/issues/1724: No explicit monetary reward found
 - **safety_review** — https://github.com/Cookit-labs/Intent/issues/209: Possible upfront payment requirement
-- **safety_review** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/684: Potential credential, wallet, or payment demand
+- **rejected** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/684: Closed issue or pull request
