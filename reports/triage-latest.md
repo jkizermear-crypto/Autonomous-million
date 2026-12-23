@@ -2,7 +2,7 @@
 
 Automated screening only. No payout is verified. Safety-review candidates are NOT approved.
 
-Total: 128
+Total: 129
 Potential candidates: 10
 Safety blocked/review: 39
 
@@ -134,3 +134,4 @@ Safety blocked/review: 39
 - **safety_review** — https://github.com/Cookit-labs/Intent/issues/209: Possible upfront payment requirement
 - **rejected** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/684: Closed issue or pull request
 - **needs_review** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/609: Possible reward; payout and eligibility unverified
+- **rejected** — https://github.com/Novatip/novatip-web/issues/751: No explicit monetary reward found
