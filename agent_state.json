@@ -1,5 +1,5 @@
 {
-  "runs": 194,
+  "runs": 195,
   "ideas": [
     {
       "name": "Decentralized Indexing Subgraph Optimization",
@@ -58,7 +58,7 @@
   ],
   "verified_revenue_usd": 0,
   "verified_expenses_usd": 0,
-  "last_run_at": "2026-12-23T13:19:45.333218+00:00",
+  "last_run_at": "2026-12-23T22:40:40.805068+00:00",
   "opportunities": [
     {
       "url": "https://github.com/tadanobutubutu/screeps/issues/5",
@@ -272,7 +272,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-11T23:43:42.676248+00:00",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "payment_verified": false,
       "payment_review_status": "lookup_failed_HTTPError"
     },
@@ -287,7 +287,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-12T00:27:36.086227+00:00",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "screening_evidence": {
         "reward_amount_stated": true,
         "acceptance_criteria_stated": true,
@@ -2896,6 +2896,46 @@
       "screening_score": 3,
       "screening_flags": [],
       "payment_verified": false
+    },
+    {
+      "url": "https://github.com/Arrow-air/website/issues/275",
+      "title": "[Bounty Proposal][Content] Simplified Chinese (zh-CN) Grants guide — 40 USDC",
+      "repository": "arrow-air/website",
+      "description_excerpt": "### Category\n\nContent\n\n### Project\n\nNone\n\n### USDC reward, optional\n\n40\n\n### ARROW reward, optional\n\n_No response_\n\n### Expected completion window\n\n~1 week after assignment\n\n### Expiry date, optional\n\n_No response_\n\n### Disciplines\n\n- [ ] 🔷 Engineering: Mechanical\n- [ ] 🔷 Engineering: CAD\n- [ ] 🔷 Engineering: Electrical\n- [ ] 🔷 Engineering: Aerodynamics\n- [ ] 🔷 Engineering: Power\n- [ ] 🔷 Engineering: Propulsion\n- [ ] 🔷 Engineering: Certification\n- [ ] 🔷 Engineering: Safety\n- [ ] 🟦 Flight Systems: Firmware\n- [ ] 🟦 Flight Systems: Software\n- [ ] 🟦 Flight Systems: Controls\n- [ ] 🟦 Flight Systems: Autonomy\n- [ ] 🟦 Flight Systems: Telemetry\n- [ ] 🟦 Flight Systems: Simulation\n- [ ] 🟧 Flight Ops: Piloting\n- [ ] 🟧 Flight Ops: Flight Test\n- [ ] 🟧 Flight Ops: Maintenance\n- [ ] 🟧 Flight Ops: Support\n- [ ] 🟧 Flight Ops: Regulatory\n- [ ] 🟧 Flight Ops: Missions\n- [ ] 🟫 Manufacturing: 3D Printing\n- [ ] 🟫 Manufacturing: Machining\n- [ ] 🟫 Manufacturing: Composites\n- [ ] 🟫 Manufacturing: Assembly\n- [ ] 🟫 Manufacturing: Sourcing\n- [ ] 🟫 Manufacturing: Quality\n- [ ] 🟥 Design: Industrial\n- [ ] 🟥 Design: Interface\n- [ ] 🟥 Design: Graphics\n- [ ] 🟪 Content: Documentation\n- [ ] 🟪 Content: Media\n- [ ] 🟪 Content: Social Media\n- [ ] 🟩 Growth: Marketing\n- [ ] 🟩 Growth: Community\n- [ ] 🟩 Growth: Business Development\n- [ ] 🟨 Local: Hosting\n- [ ] 🟨 Local: Workshops\n- [ ] 🟨 Local: Vertiports\n- [ ] ⬛ Operations: Governance\n- [ ] ⬛ Operations: Tokenomics\n- [ ] ⬛ Operations: Coordination\n- [ ] ⬛ Operations: Legal\n- [ ] ⬛ Operations: Tooling\n\n### Thumbnail image URL, optional\n\n_No response_\n\n### Short bounty board description\n\nTranslate Arrow's Grants pages into Simplified Chinese so Chinese-speaking contributors can understand grant eligibility and how to apply.\n\n### Reference material\n\n- docs-bounty/gran",
+      "updated_at": "2026-12-23T22:30:19Z",
+      "labels": [
+        "bounty:proposed"
+      ],
+      "discovered_at": "2026-12-23T22:40:40.805068+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": true
+      },
+      "screening_score": 4,
+      "screening_flags": [],
+      "payment_verified": false
+    },
+    {
+      "url": "https://github.com/drew-dot-com/charter/issues/2194",
+      "title": "[Docs proposal] Spanish (es) host-operator mini guide — request slop-wanted and US$30-equivalent confirmation",
+      "repository": "drew-dot-com/charter",
+      "description_excerpt": "Hi Drew — proposal first, per CONTRIBUTING.md. I have not started work and will not open a PR unless you label this `slop-wanted` or confirm the scope here.\n\nI saw #2163 proposing a Spanish agent quickstart. This is a different, smaller scope for host operators, aligned with Charter's stated goal that anyone should be able to run a host on common hardware.\n\nProposed scope, one PR:\n- `docs/es/host-operator.md` — a short Spanish mini guide for a first-time host operator: what a host is, hardware/network prerequisites at a high level, registration/probe/listing flow, how payment intervals work in USDC on Base, basic safety notes (operators can see what runs on their machine; renters should not treat a home as private from the operator), and links back to the English docs.\n- Link from the README/docs index if you want it.\n- Commands, env vars, URLs, prices, wallet/payment terms and warnings copied exactly from the English source. No code changes, no live lease purchased, no production probing for this docs work.\n\nPrice request: **US$30 fixed-equivalent**. I know Charter's Slop pool is points-based ($200/mo, Base USDC), so please confirm in writing whether a merged PR for this exact scope would be allocated/scored to at least **30 USDC net** in the December pool, or tell me the exact points/tier and expected value rule. If a fixed US$30-equivalent cannot be confirmed, I will not start.\n\nAI disclosure: AI-assisted drafting with native Spanish human review line by line. If a PR is opened, I will name the agent and exact model as CONTRIBUTING.md requires.\n\nPlease confirm before I start:\n1. This host-operator Spanish scope is wanted, assigned to me, and does not duplicate #2163; please add `slop-wanted` if yes.\n2. Fixed **30 USDC net on Base** after merge/acceptance, or the exac",
+      "updated_at": "2026-12-23T22:14:33Z",
+      "labels": [],
+      "discovered_at": "2026-12-23T22:40:40.805068+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": true
+      },
+      "screening_score": 4,
+      "screening_flags": [],
+      "payment_verified": false
     }
   ],
   "triage": [
@@ -2979,14 +3019,14 @@
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/5",
       "title": "[Bounty: $700] Deep Recursive Generic Type Solver Fails Invariant Fuzzing in src/types/state.ts",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "reason": "Previously blacklisted; do not reconsider",
       "checked_at": "2026-12-23T13:20:00.345173+00:00"
     },
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/2",
       "title": "[Bounty: $850] Bedrock Physics: 1-Tick Kinematic Ghost Teleportation and Swept AABB Dropout",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "reason": "Issue could not be checked: HTTPError",
       "checked_at": "2026-12-23T13:20:00.345173+00:00"
     },

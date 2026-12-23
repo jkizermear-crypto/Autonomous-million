@@ -1,18 +1,18 @@
 # Credible Scout v4
 
-Checked: 2026-12-23T13:19:45.333218+00:00
-GitHub issues returned: 94
-New candidates stored: 1
+Checked: 2026-12-23T22:40:40.805068+00:00
+GitHub issues returned: 92
+New candidates stored: 2
 Previously stored blocked-repository items quarantined: 2
 All saved candidates are UNVERIFIED; no payment or escrow was authenticated.
 
 ## Exclusion counts
-- already_known_or_rejected: 5
-- missing_reward_or_deliverables: 85
+- missing_reward_or_deliverables: 87
 - safety_flags: 3
 
 ## New candidates
-- https://github.com/Novatip/novatip-web/issues/751 — evidence indicators 3/4; payment verified: no
+- https://github.com/Arrow-air/website/issues/275 — evidence indicators 4/4; payment verified: no
+- https://github.com/drew-dot-com/charter/issues/2194 — evidence indicators 4/4; payment verified: no
 
 ## Search errors
 - None
