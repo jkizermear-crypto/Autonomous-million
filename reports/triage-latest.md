@@ -2,8 +2,8 @@
 
 Automated screening only. No payout is verified. Safety-review candidates are NOT approved.
 
-Total: 131
-Potential candidates: 10
+Total: 132
+Potential candidates: 11
 Safety blocked/review: 38
 
 - **rejected** — https://github.com/tadanobutubutu/screeps/issues/5: Maintenance automation or contest
@@ -137,3 +137,4 @@ Safety blocked/review: 38
 - **rejected** — https://github.com/Novatip/novatip-web/issues/751: Closed issue or pull request
 - **safety_review** — https://github.com/Arrow-air/website/issues/275: Possible upfront payment requirement
 - **safety_review** — https://github.com/drew-dot-com/charter/issues/2194: Possible upfront payment requirement
+- **needs_review** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/695: Possible reward; payout and eligibility unverified
