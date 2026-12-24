@@ -4,7 +4,7 @@ Automated screening only. No payout is verified. Safety-review candidates are NO
 
 Total: 131
 Potential candidates: 10
-Safety blocked/review: 39
+Safety blocked/review: 38
 
 - **rejected** — https://github.com/tadanobutubutu/screeps/issues/5: Maintenance automation or contest
 - **rejected** — https://github.com/relayhop/sn-monetization-runtime/issues/1277: Maintenance automation or contest
@@ -116,7 +116,7 @@ Safety blocked/review: 39
 - **rejected** — https://github.com/milepost-labs/milepost/issues/859: No explicit monetary reward found
 - **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/917: Closed issue or pull request
 - **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/918: Closed issue or pull request
-- **safety_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/931: Possible upfront payment requirement
+- **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/931: Closed issue or pull request
 - **safety_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/919: Possible upfront payment requirement
 - **needs_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/925: Possible reward; payout and eligibility unverified
 - **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/926: Closed issue or pull request
