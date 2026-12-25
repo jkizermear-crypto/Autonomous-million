@@ -1,5 +1,5 @@
 {
-  "runs": 200,
+  "runs": 201,
   "ideas": [
     {
       "name": "Decentralized Indexing Subgraph Optimization",
@@ -58,7 +58,7 @@
   ],
   "verified_revenue_usd": 0,
   "verified_expenses_usd": 0,
-  "last_run_at": "2026-12-25T13:18:21.322240+00:00",
+  "last_run_at": "2026-12-25T22:35:30.079865+00:00",
   "opportunities": [
     {
       "url": "https://github.com/tadanobutubutu/screeps/issues/5",
@@ -272,7 +272,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-11T23:43:42.676248+00:00",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "payment_verified": false,
       "payment_review_status": "lookup_failed_HTTPError"
     },
@@ -287,7 +287,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-12T00:27:36.086227+00:00",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "screening_evidence": {
         "reward_amount_stated": true,
         "acceptance_criteria_stated": true,
@@ -2958,6 +2958,27 @@
       "screening_score": 4,
       "screening_flags": [],
       "payment_verified": false
+    },
+    {
+      "url": "https://github.com/pollinations/pollinations/issues/24250",
+      "title": "Je me connecte. À guittobe, mais ça me donne pas l'argent de quest.",
+      "repository": "pollinations/pollinations",
+      "description_excerpt": "### How this quest works\n\nCommunity quests are maintainer-owned tasks. After your linked PR merges, you can claim the stated amount for your 🌱 Quest balance.\nOnly maintainers should mark issues as community quests. If a community member proposes a quest, a maintainer should create the final quest issue before labeling it.\nA maintainer sets the amount with one category label: `reward-helpful` $0.50, `reward-solid` $3, `reward-substantial` $10 or `reward-major` $25 in 🌱 Quest balance.\n\n1. Read the issue and submit a focused PR against `main`. Multiple contributors may submit solutions; no assignment is needed before starting.\n2. **Start the PR description with `Fixes #N`** so GitHub links it to this quest.\n3. Maintainers compare completed approaches and select the best one, preferring correctness, clarity, and minimal code.\n4. The author of the selected merged PR earns the amount; no issue assignment is needed.\n5. After merge, open [enter.pollinations.ai](https://enter.pollinations.ai/quests), check quests, and claim what you earned.\n\nFor code quests, if you use a coding agent, ask it to read the [Ponytail skill](https://github.com/pollinations/pollinations/blob/main/.agents/skills/ponytail/SKILL.md). It favors the smallest correct change without skipping required checks.\n\nNeed help? Drop a comment here or ask in [Discord #dev-talk](https://discord.com/channels/885844321461485618/920274483896516609).\n\n\n### Goal\n\nMe.d.s.d\n\n### What to build\n\n-\n-\n-\n\n\n### Acceptance criteria\n\n- [ ]\n- [ ]\n- [ ] Tests passing locally (`npm run test`)\n- [ ] `npx @biomejs/biome check --write` run on modified files\n\n\n### Resources\n\n- [AGENTS.md](https://github.com/pollinations/pollinations/blob/main/AGENTS.md)\n- [API docs](https://gen.pollinations.ai/api/docs)\n- Apps: sign users in with [Pollinat",
+      "updated_at": "2026-12-25T22:28:21Z",
+      "labels": [
+        "REVIEW"
+      ],
+      "discovered_at": "2026-12-25T22:35:30.079865+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": false
+      },
+      "screening_score": 3,
+      "screening_flags": [],
+      "payment_verified": false
     }
   ],
   "triage": [
@@ -3041,14 +3062,14 @@
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/5",
       "title": "[Bounty: $700] Deep Recursive Generic Type Solver Fails Invariant Fuzzing in src/types/state.ts",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "reason": "Previously blacklisted; do not reconsider",
       "checked_at": "2026-12-25T13:18:34.955513+00:00"
     },
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/2",
       "title": "[Bounty: $850] Bedrock Physics: 1-Tick Kinematic Ghost Teleportation and Swept AABB Dropout",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "reason": "Issue could not be checked: HTTPError",
       "checked_at": "2026-12-25T13:18:34.955513+00:00"
     },
