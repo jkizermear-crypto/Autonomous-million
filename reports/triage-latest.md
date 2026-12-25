@@ -2,8 +2,8 @@
 
 Automated screening only. No payout is verified. Safety-review candidates are NOT approved.
 
-Total: 132
-Potential candidates: 11
+Total: 133
+Potential candidates: 12
 Safety blocked/review: 38
 
 - **rejected** — https://github.com/tadanobutubutu/screeps/issues/5: Maintenance automation or contest
@@ -113,7 +113,7 @@ Safety blocked/review: 38
 - **needs_review** — https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4431: Possible reward; payout and eligibility unverified
 - **needs_review** — https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432: Possible reward; payout and eligibility unverified
 - **rejected** — https://github.com/Novatip/novatip-contracts/issues/384: Closed issue or pull request
-- **rejected** — https://github.com/milepost-labs/milepost/issues/859: No explicit monetary reward found
+- **rejected** — https://github.com/milepost-labs/milepost/issues/859: Closed issue or pull request
 - **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/917: Closed issue or pull request
 - **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/918: Closed issue or pull request
 - **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/931: Closed issue or pull request
@@ -138,3 +138,4 @@ Safety blocked/review: 38
 - **safety_review** — https://github.com/Arrow-air/website/issues/275: Possible upfront payment requirement
 - **safety_review** — https://github.com/drew-dot-com/charter/issues/2194: Possible upfront payment requirement
 - **needs_review** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/695: Possible reward; payout and eligibility unverified
+- **needs_review** — https://github.com/pollinations/pollinations/issues/24250: Possible reward; payout and eligibility unverified
