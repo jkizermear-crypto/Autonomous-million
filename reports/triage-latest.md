@@ -37,7 +37,7 @@ Safety blocked/review: 38
 - **rejected** — https://github.com/frankxai/arcanea-ai-app/issues/276: No explicit monetary reward found
 - **rejected** — https://github.com/ottobot-ai/cardano-scala-lab/issues/64: Closed issue or pull request
 - **rejected** — https://github.com/scottonchain/microcredit-agent-testbed/issues/15: No explicit monetary reward found
-- **rejected** — https://github.com/the-vibey-project/vibey/issues/836: No explicit monetary reward found
+- **rejected** — https://github.com/the-vibey-project/vibey/issues/836: Closed issue or pull request
 - **rejected** — https://github.com/the-vibey-project/vibey/issues/839: Closed issue or pull request
 - **rejected** — https://github.com/xpex-systems-ai/GXEON-AI/issues/437: No explicit monetary reward found
 - **rejected** — https://github.com/BasedHardware/omi/issues/21262: Closed issue or pull request
@@ -130,7 +130,7 @@ Safety blocked/review: 38
 - **rejected** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/674: Closed issue or pull request
 - **rejected** — https://github.com/safetrustcr/dApp-SafeTrust/issues/654: No explicit monetary reward found
 - **rejected** — https://github.com/safetrustcr/dApp-SafeTrust/issues/657: Closed issue or pull request
-- **rejected** — https://github.com/soterika/aura-vault-protocol/issues/1724: No explicit monetary reward found
+- **rejected** — https://github.com/soterika/aura-vault-protocol/issues/1724: Closed issue or pull request
 - **safety_review** — https://github.com/Cookit-labs/Intent/issues/209: Possible upfront payment requirement
 - **rejected** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/684: Closed issue or pull request
 - **needs_review** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/609: Possible reward; payout and eligibility unverified
