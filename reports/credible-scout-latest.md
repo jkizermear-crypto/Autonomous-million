@@ -1,14 +1,15 @@
 # Credible Scout v4
 
-Checked: 2026-12-27T04:53:17.474476+00:00
-GitHub issues returned: 94
+Checked: 2026-12-27T12:50:47.654747+00:00
+GitHub issues returned: 88
 New candidates stored: 0
 Previously stored blocked-repository items quarantined: 2
 All saved candidates are UNVERIFIED; no payment or escrow was authenticated.
 
 ## Exclusion counts
-- missing_reward_or_deliverables: 91
-- safety_flags: 3
+- already_known_or_rejected: 1
+- missing_reward_or_deliverables: 83
+- safety_flags: 4
 
 ## New candidates
 
