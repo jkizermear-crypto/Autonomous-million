@@ -1,5 +1,5 @@
 {
-  "runs": 207,
+  "runs": 208,
   "ideas": [
     {
       "name": "Decentralized Indexing Subgraph Optimization",
@@ -58,7 +58,7 @@
   ],
   "verified_revenue_usd": 0,
   "verified_expenses_usd": 0,
-  "last_run_at": "2026-12-27T21:57:57.595283+00:00",
+  "last_run_at": "2026-12-28T05:20:58.813347+00:00",
   "opportunities": [
     {
       "url": "https://github.com/tadanobutubutu/screeps/issues/5",
@@ -272,7 +272,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-11T23:43:42.676248+00:00",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "payment_verified": false,
       "payment_review_status": "lookup_failed_HTTPError"
     },
@@ -287,7 +287,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-12T00:27:36.086227+00:00",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "screening_evidence": {
         "reward_amount_stated": true,
         "acceptance_criteria_stated": true,
@@ -2979,6 +2979,27 @@
       "screening_score": 3,
       "screening_flags": [],
       "payment_verified": false
+    },
+    {
+      "url": "https://github.com/nick-transition/fitapp/issues/334",
+      "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) Open Source Strategy — $100",
+      "repository": "nick-transition/fitapp",
+      "description_excerpt": "Hi FitApp team, I'd like to propose a US$100 documentation bounty under `BOUNTIES.md` (S band, docs: $100–200) to translate FitApp's open-source strategy into Simplified Chinese (zh-CN). This is the \"Open Source Model\" document linked from the README and referenced by `BOUNTIES.md` for the 25% revenue pool — currently English-only, so a Chinese-speaking contributor evaluating whether to invest time here has to read the revenue split, licensing and payout rules in English.\n\n**Gap:** Existing zh-CN proposals cover the README (#277), CONTRIBUTING (#288), BOUNTIES (#289), the exercise library (#301), the ROADMAP (#314) and the Code of Conduct (#333). I searched issues and pull requests with five keyword groups (`open-source-strategy zh-CN`, `open-source-strategy.zh-CN`, `Simplified Chinese strategy`, `中文 策略`, `open-source-strategy Chinese`) and couldn't find an active claim covering this file; #333 covers only `CODE_OF_CONDUCT.zh-CN.md`, not the strategy. If this translation is already assigned, I'm happy to withdraw.\n\n**Deliverable (docs-only, one PR):**\n1. `docs/proposals/stripe-monetization/open-source-strategy.zh-CN.md` — full Simplified Chinese translation of the current source (about 210 lines / roughly 950 English words, including tables and code blocks), same structure, heading order and tables.\n2. If requested, I'll add language links between the English and Chinese versions.\n3. I'll include a short glossary in the PR description and follow the terminology of any translations merged before submission.\n\nOnly prose is localized: percentages, dollar amounts, file paths, URLs, code blocks, formulas, license names and product/protocol names stay unchanged. This is translation only — I will not change any policy claim, number or rule.\n\n**Acceptance criteria:**\n- [ ] The ",
+      "updated_at": "2026-12-28T04:43:59Z",
+      "labels": [
+        "bounty-proposal"
+      ],
+      "discovered_at": "2026-12-28T05:20:58.813347+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": true
+      },
+      "screening_score": 4,
+      "screening_flags": [],
+      "payment_verified": false
     }
   ],
   "triage": [
@@ -3062,14 +3083,14 @@
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/5",
       "title": "[Bounty: $700] Deep Recursive Generic Type Solver Fails Invariant Fuzzing in src/types/state.ts",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "reason": "Previously blacklisted; do not reconsider",
       "checked_at": "2026-12-27T21:58:13.747803+00:00"
     },
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/2",
       "title": "[Bounty: $850] Bedrock Physics: 1-Tick Kinematic Ghost Teleportation and Swept AABB Dropout",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "reason": "Issue could not be checked: HTTPError",
       "checked_at": "2026-12-27T21:58:13.747803+00:00"
     },
