@@ -2,8 +2,8 @@
 
 Automated screening only. No payout is verified. Safety-review candidates are NOT approved.
 
-Total: 133
-Potential candidates: 12
+Total: 134
+Potential candidates: 13
 Safety blocked/review: 38
 
 - **rejected** — https://github.com/tadanobutubutu/screeps/issues/5: Maintenance automation or contest
@@ -139,3 +139,4 @@ Safety blocked/review: 38
 - **safety_review** — https://github.com/drew-dot-com/charter/issues/2194: Possible upfront payment requirement
 - **needs_review** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/695: Possible reward; payout and eligibility unverified
 - **needs_review** — https://github.com/pollinations/pollinations/issues/24250: Possible reward; payout and eligibility unverified
+- **needs_review** — https://github.com/nick-transition/fitapp/issues/334: Possible reward; payout and eligibility unverified
