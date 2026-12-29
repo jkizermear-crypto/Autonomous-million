@@ -3,7 +3,7 @@
 Automated screening only. No payout is verified. Safety-review candidates are NOT approved.
 
 Total: 134
-Potential candidates: 13
+Potential candidates: 12
 Safety blocked/review: 36
 
 - **rejected** — https://github.com/tadanobutubutu/screeps/issues/5: Maintenance automation or contest
@@ -118,7 +118,7 @@ Safety blocked/review: 36
 - **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/918: Closed issue or pull request
 - **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/931: Closed issue or pull request
 - **safety_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/919: Possible upfront payment requirement
-- **needs_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/925: Possible reward; payout and eligibility unverified
+- **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/925: Closed issue or pull request
 - **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/926: Closed issue or pull request
 - **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/927: Closed issue or pull request
 - **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/930: Closed issue or pull request
