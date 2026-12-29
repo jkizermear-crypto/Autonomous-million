@@ -128,7 +128,7 @@ Safety blocked/review: 36
 - **rejected** — https://github.com/JSE-ORG/trust-link-backend/issues/1307: Closed issue or pull request
 - **rejected** — https://github.com/StellarRoute/StellarRoute/issues/1696: Closed issue or pull request
 - **rejected** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/674: Closed issue or pull request
-- **rejected** — https://github.com/safetrustcr/dApp-SafeTrust/issues/654: No explicit monetary reward found
+- **rejected** — https://github.com/safetrustcr/dApp-SafeTrust/issues/654: Closed issue or pull request
 - **rejected** — https://github.com/safetrustcr/dApp-SafeTrust/issues/657: Closed issue or pull request
 - **rejected** — https://github.com/soterika/aura-vault-protocol/issues/1724: Closed issue or pull request
 - **safety_review** — https://github.com/Cookit-labs/Intent/issues/209: Possible upfront payment requirement
