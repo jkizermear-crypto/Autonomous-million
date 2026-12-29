@@ -4,7 +4,7 @@ Automated screening only. No payout is verified. Safety-review candidates are NO
 
 Total: 134
 Potential candidates: 13
-Safety blocked/review: 38
+Safety blocked/review: 36
 
 - **rejected** — https://github.com/tadanobutubutu/screeps/issues/5: Maintenance automation or contest
 - **rejected** — https://github.com/relayhop/sn-monetization-runtime/issues/1277: Maintenance automation or contest
@@ -42,7 +42,7 @@ Safety blocked/review: 38
 - **rejected** — https://github.com/xpex-systems-ai/GXEON-AI/issues/437: No explicit monetary reward found
 - **rejected** — https://github.com/BasedHardware/omi/issues/21262: Closed issue or pull request
 - **safety_review** — https://github.com/DigiMonk73/BTCTX-MCP/issues/41: Possible upfront payment requirement
-- **safety_review** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/150: Possible upfront payment requirement
+- **rejected** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/150: Closed issue or pull request
 - **safety_review** — https://github.com/claude-builders-bounty/claude-builders-bounty/issues/2: Potential credential, wallet, or payment demand
 - **safety_review** — https://github.com/claude-builders-bounty/claude-builders-bounty/issues/3: Potential credential, wallet, or payment demand
 - **safety_review** — https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5: Potential credential, wallet, or payment demand
@@ -135,7 +135,7 @@ Safety blocked/review: 38
 - **rejected** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/684: Closed issue or pull request
 - **needs_review** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/609: Possible reward; payout and eligibility unverified
 - **rejected** — https://github.com/Novatip/novatip-web/issues/751: Closed issue or pull request
-- **safety_review** — https://github.com/Arrow-air/website/issues/275: Possible upfront payment requirement
+- **rejected** — https://github.com/Arrow-air/website/issues/275: Closed issue or pull request
 - **safety_review** — https://github.com/drew-dot-com/charter/issues/2194: Possible upfront payment requirement
 - **needs_review** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/695: Possible reward; payout and eligibility unverified
 - **needs_review** — https://github.com/pollinations/pollinations/issues/24250: Possible reward; payout and eligibility unverified
