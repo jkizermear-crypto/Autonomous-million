@@ -136,7 +136,7 @@ Safety blocked/review: 34
 - **needs_review** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/609: Possible reward; payout and eligibility unverified
 - **rejected** — https://github.com/Novatip/novatip-web/issues/751: Closed issue or pull request
 - **rejected** — https://github.com/Arrow-air/website/issues/275: Closed issue or pull request
-- **safety_review** — https://github.com/drew-dot-com/charter/issues/2194: Possible upfront payment requirement
+- **safety_review** — https://github.com/drew-dot-com/charter/issues/2194: Issue could not be checked: HTTPError
 - **needs_review** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/695: Possible reward; payout and eligibility unverified
 - **needs_review** — https://github.com/pollinations/pollinations/issues/24250: Possible reward; payout and eligibility unverified
 - **needs_review** — https://github.com/nick-transition/fitapp/issues/334: Possible reward; payout and eligibility unverified
