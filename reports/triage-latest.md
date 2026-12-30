@@ -4,7 +4,7 @@ Automated screening only. No payout is verified. Safety-review candidates are NO
 
 Total: 134
 Potential candidates: 12
-Safety blocked/review: 36
+Safety blocked/review: 34
 
 - **rejected** — https://github.com/tadanobutubutu/screeps/issues/5: Maintenance automation or contest
 - **rejected** — https://github.com/relayhop/sn-monetization-runtime/issues/1277: Maintenance automation or contest
@@ -41,7 +41,7 @@ Safety blocked/review: 36
 - **rejected** — https://github.com/the-vibey-project/vibey/issues/839: Closed issue or pull request
 - **rejected** — https://github.com/xpex-systems-ai/GXEON-AI/issues/437: No explicit monetary reward found
 - **rejected** — https://github.com/BasedHardware/omi/issues/21262: Closed issue or pull request
-- **safety_review** — https://github.com/DigiMonk73/BTCTX-MCP/issues/41: Possible upfront payment requirement
+- **rejected** — https://github.com/DigiMonk73/BTCTX-MCP/issues/41: No explicit monetary reward found
 - **rejected** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/150: Closed issue or pull request
 - **safety_review** — https://github.com/claude-builders-bounty/claude-builders-bounty/issues/2: Potential credential, wallet, or payment demand
 - **safety_review** — https://github.com/claude-builders-bounty/claude-builders-bounty/issues/3: Potential credential, wallet, or payment demand
@@ -117,7 +117,7 @@ Safety blocked/review: 36
 - **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/917: Closed issue or pull request
 - **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/918: Closed issue or pull request
 - **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/931: Closed issue or pull request
-- **safety_review** — https://github.com/safetrustcr/backend-SafeTrust/issues/919: Possible upfront payment requirement
+- **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/919: Closed issue or pull request
 - **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/925: Closed issue or pull request
 - **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/926: Closed issue or pull request
 - **rejected** — https://github.com/safetrustcr/backend-SafeTrust/issues/927: Closed issue or pull request
