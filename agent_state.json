@@ -1,5 +1,5 @@
 {
-  "runs": 219,
+  "runs": 220,
   "ideas": [
     {
       "name": "Decentralized Indexing Subgraph Optimization",
@@ -58,7 +58,7 @@
   ],
   "verified_revenue_usd": 0,
   "verified_expenses_usd": 0,
-  "last_run_at": "2027-01-01T05:54:07.166321+00:00",
+  "last_run_at": "2027-01-01T14:42:07.917851+00:00",
   "opportunities": [
     {
       "url": "https://github.com/tadanobutubutu/screeps/issues/5",
@@ -272,7 +272,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-11T23:43:42.676248+00:00",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "payment_verified": false,
       "payment_review_status": "lookup_failed_HTTPError"
     },
@@ -287,7 +287,7 @@
         "algorithm"
       ],
       "discovered_at": "2026-10-12T00:27:36.086227+00:00",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "screening_evidence": {
         "reward_amount_stated": true,
         "acceptance_criteria_stated": true,
@@ -3022,6 +3022,92 @@
       "screening_score": 3,
       "screening_flags": [],
       "payment_verified": false
+    },
+    {
+      "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/6",
+      "title": "[PAID BOUNTY - $660] Enhanced Image Preview",
+      "repository": "warpspeedopen-source/warpspeed-bounties",
+      "description_excerpt": "## Bounty Overview\n\nBuild an enhanced full-screen image preview experience for the warpSpeed app.\n\nThis bounty upgrades how users view images across the app. When a user taps an image, it should open in a fast, smooth, full-screen modal/lightbox with zoom, pan, swipe navigation, and optional actions such as download, share, and delete where permissions allow.\n\nThe goal is to make image viewing feel modern, responsive, and consistent across the app.\n\nThis bounty is part of the warpSpeed OPEN developer bounty programme.\n\n## Reward\n\n$660\n\n## Difficulty\n\nMedium\n\n## Main Skills\n\n* React Native\n* TypeScript\n* Gesture Handling\n* Image Preview UI\n* Mobile Interaction Design\n* Reusable Component Architecture\n\n## Design Reference\n\nhttps://xd.adobe.com/view/1ed5f38b-2e22-4086-b041-6922a0313bf6-4b86/\n\n## High-Level Scope\n\nThe selected developer will build a reusable enhanced image preview feature.\n\nThe implementation should include:\n\n* Full-screen image preview modal or lightbox\n* Open preview when a user taps an image\n* Pinch-to-zoom support\n* Panning support\n* Swipe navigation between multiple images\n* Smooth transitions and responsive gestures\n* Reliable scaling without freezing or pixelation\n* Optional download action where permissions allow\n* Optional share action where permissions allow\n* Optional delete action where permissions allow\n* Clean separation between preview component, gesture/zoom layer, and action helpers\n* Reusable TypeScript and React Native implementation\n\nFull technical requirements, submission rules, acceptance criteria, and final design expectations are available on the official bounty page.\n\n## View Full Bounty Details & Sign Up\n\nTo see the full bounty specification and apply, visit:\n\nhttps://warpspeedopen.org/bounties\n\n## How to Claim\n\n1. Open the bounty ",
+      "updated_at": "2027-01-01T14:39:17Z",
+      "labels": [
+        "help wanted",
+        "bounty",
+        "paid",
+        "open",
+        "typescript",
+        "ui",
+        "react-native",
+        "frontend"
+      ],
+      "discovered_at": "2027-01-01T14:42:07.917851+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": false
+      },
+      "screening_score": 3,
+      "screening_flags": [],
+      "payment_verified": false
+    },
+    {
+      "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/7",
+      "title": "[PAID BOUNTY - $660] Note Locking - Biometrics/PIN",
+      "repository": "warpspeedopen-source/warpspeed-bounties",
+      "description_excerpt": "## Bounty Overview\n\nBuild note-level locking for the warpSpeed Notes experience using biometrics, device authentication, or a user-defined PIN.\n\nThis bounty gives users a private vault inside Notes. Users should be able to lock new or existing notes, clearly see which notes are locked, and unlock them only after successful authentication.\n\nLocked notes must stay hidden or obscured until unlocked, and the app should require re-authentication after app restart or after a configurable timeout.\n\nThis bounty is part of the warpSpeed OPEN developer bounty programme.\n\n## Reward\n\n$660\n\n## Difficulty\n\nMedium\n\n## Main Skills\n\n* React Native\n* TypeScript\n* Biometric Authentication\n* Secure UI States\n* Notes Feature Development\n* Mobile Security UX\n* Reusable Component Architecture\n\n## Design Reference\n\nhttps://xd.adobe.com/view/b74cd4eb-ec51-400e-bdb2-5041a123510c-e21f/\n\n## High-Level Scope\n\nThe selected developer will build a secure note locking feature for the Notes experience.\n\nThe implementation should include:\n\n* Ability to lock a new note\n* Ability to lock an existing note\n* Authentication using Face ID, Touch ID, fingerprint, device PIN, or user-defined PIN where supported\n* Clear locked-note state in the UI\n* Locked notes hidden or obscured until authentication succeeds\n* Secure lock screen for unauthenticated access attempts\n* No note content revealed before successful unlock\n* Re-authentication after app restart\n* Re-authentication after a configurable timeout period\n* Ability to remove a note lock through note settings\n* Ability to change lock settings through note settings\n* Authentication required before removing or changing a lock\n* Clear UI indicators such as lock icons or labels\n* Clean separation between authentication layer, note-locking logic, and UI components\n",
+      "updated_at": "2027-01-01T14:39:18Z",
+      "labels": [
+        "help wanted",
+        "bounty",
+        "paid",
+        "typescript",
+        "ui",
+        "react-native",
+        "frontend",
+        "security"
+      ],
+      "discovered_at": "2027-01-01T14:42:07.917851+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": false
+      },
+      "screening_score": 3,
+      "screening_flags": [],
+      "payment_verified": false
+    },
+    {
+      "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/9",
+      "title": "[PAID BOUNTY - $750] Audio Note Recording",
+      "repository": "warpspeedopen-source/warpspeed-bounties",
+      "description_excerpt": "## Bounty Overview\n\nBuild full audio-note recording, playback, transcription, and management support for the warpSpeed Notes experience.\n\nThis bounty allows users to record quick voice notes directly inside the app, save them as audio attachments to notes, transcribe them into text, and replay/manage them later through a reliable in-note audio player.\n\nThe implementation should use the provided app skeleton and OpenAPI spec, with clean separation between UI components, audio logic, backend helpers, and shared utilities.\n\nThis bounty is part of the warpSpeed OPEN developer bounty programme.\n\n## Reward\n\n$750\n\n## Difficulty\n\nHard\n\n## Main Skills\n\n* React Native\n* TypeScript\n* Audio Recording\n* Audio Playback\n* Notes Feature Development\n* OpenAPI Integration\n* Mobile Interaction Design\n* Reusable Component Architecture\n\n## Design Reference\n\nhttps://xd.adobe.com/view/213c6545-595b-4346-845a-3a2b6f14cd78-746f/\n\n## High-Level Scope\n\nThe selected developer will build audio-note functionality for the Notes app.\n\nThe implementation should include:\n\n* A dedicated “Record Audio” button separate from the speech-to-text microphone icon\n* Recording controls for start, pause, resume, stop, cancel, and save\n* Timer showing recording duration\n* Waveform or visual animation during active recording\n* Bottom sheet or inline recording panel\n* Save recording as an audio file attached to a new note\n* Display recorded audio clip inside the note\n* Transcribe option for converting audio into written note content\n* Audio sharing support where applicable\n* Inline or panel-based audio player\n* Play, pause, seek, rewind, and fast-forward controls\n* Playback speed options including 1.5x and 2x\n* Duration and elapsed time display\n* Progress bar or waveform visualisation\n* Delete audio attachment option",
+      "updated_at": "2027-01-01T14:39:19Z",
+      "labels": [
+        "help wanted",
+        "bounty",
+        "paid",
+        "open",
+        "typescript",
+        "ui",
+        "react-native",
+        "frontend",
+        "audio",
+        "notes"
+      ],
+      "discovered_at": "2027-01-01T14:42:07.917851+00:00",
+      "status": "unverified",
+      "screening_evidence": {
+        "explicit_reward": true,
+        "acceptance_criteria": true,
+        "submission_method": true,
+        "escrow_or_platform_claim": false
+      },
+      "screening_score": 3,
+      "screening_flags": [],
+      "payment_verified": false
     }
   ],
   "triage": [
@@ -3105,14 +3191,14 @@
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/5",
       "title": "[Bounty: $700] Deep Recursive Generic Type Solver Fails Invariant Fuzzing in src/types/state.ts",
-      "status": "rejected_safety_audit",
+      "status": "blocked_repository_safety_review",
       "reason": "Previously blacklisted; do not reconsider",
       "checked_at": "2027-01-01T05:54:17.414262+00:00"
     },
     {
       "url": "https://github.com/Senthemodder/aquarium-of-gullibles/issues/2",
       "title": "[Bounty: $850] Bedrock Physics: 1-Tick Kinematic Ghost Teleportation and Swept AABB Dropout",
-      "status": "safety_review",
+      "status": "blocked_repository_safety_review",
       "reason": "Issue could not be checked: HTTPError",
       "checked_at": "2027-01-01T05:54:17.414262+00:00"
     },
