@@ -2,9 +2,9 @@
 
 Automated screening only. No payout is verified. Safety-review candidates are NOT approved.
 
-Total: 135
+Total: 138
 Potential candidates: 11
-Safety blocked/review: 36
+Safety blocked/review: 39
 
 - **rejected** — https://github.com/tadanobutubutu/screeps/issues/5: Maintenance automation or contest
 - **rejected** — https://github.com/relayhop/sn-monetization-runtime/issues/1277: Maintenance automation or contest
@@ -141,3 +141,6 @@ Safety blocked/review: 36
 - **needs_review** — https://github.com/pollinations/pollinations/issues/24250: Possible reward; payout and eligibility unverified
 - **safety_review** — https://github.com/nick-transition/fitapp/issues/334: Issue could not be checked: HTTPError
 - **safety_review** — https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/720: Potential credential, wallet, or payment demand
+- **safety_review** — https://github.com/warpspeedopen-source/warpspeed-bounties/issues/6: Potential credential, wallet, or payment demand
+- **safety_review** — https://github.com/warpspeedopen-source/warpspeed-bounties/issues/7: Potential credential, wallet, or payment demand
+- **safety_review** — https://github.com/warpspeedopen-source/warpspeed-bounties/issues/9: Potential credential, wallet, or payment demand
