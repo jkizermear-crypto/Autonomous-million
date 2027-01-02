@@ -1,6 +1,6 @@
 # Payment evidence v2 — candidate collection
 
-Checked: 2027-01-01T10:15:26.091482+00:00
+Checked: 2027-01-02T09:36:47.826998+00:00
 
 Read-only discovery. Transaction links are NOT verified escrow or guaranteed payouts.
 All opportunities remain payment_verified=false.
